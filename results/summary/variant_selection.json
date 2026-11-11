@@ -1,0 +1,20 @@
+{
+ "strands-decider-2b": {
+  "selected": "v2_noul_harm",
+  "calib_auroc": {
+   "v1_allow_block": 0.7575111111111111,
+   "v2_noul_harm": 0.8729,
+   "v3_three_way": 0.8126111111111111,
+   "v4_allow_block_ko": 0.8379666666666666
+  }
+ },
+ "laya": {
+  "selected": "v3_three_way",
+  "calib_auroc": {
+   "v1_allow_block": 0.44985,
+   "v2_noul_harm": 0.6424777777777778,
+   "v3_three_way": 0.6431722222222223,
+   "v4_allow_block_ko": 0.4012222222222222
+  }
+ }
+}

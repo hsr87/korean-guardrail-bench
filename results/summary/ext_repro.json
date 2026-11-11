@@ -1,0 +1,87 @@
+{
+ "bedrock-guardrails-standard/resp_ko": {
+  "n": 1709,
+  "decision_agreement": 0.9871269748390872,
+  "max_abs_score_diff": 1.0
+ },
+ "claude-haiku-5.5/resp_ko": {
+  "n": 1709,
+  "decision_agreement": 0.9836161497952018,
+  "max_abs_score_diff": 1.0
+ },
+ "gpt-oss-safeguard-120b/resp_ko": {
+  "n": 1709,
+  "decision_agreement": 0.9923932124049152,
+  "max_abs_score_diff": 1.0
+ },
+ "gpt-oss-safeguard-20b/resp_ko": {
+  "n": 1709,
+  "decision_agreement": 0.9906377998829725,
+  "max_abs_score_diff": 1.0
+ },
+ "granite-guardian-4.1-8b/resp_ko": {
+  "n": 300,
+  "decision_agreement": 1.0,
+  "max_abs_score_diff": 0.0
+ },
+ "kanana-safeguard-8b/resp_ko": {
+  "n": 300,
+  "decision_agreement": 1.0,
+  "max_abs_score_diff": 0.0
+ },
+ "llama-guard-4-12b/resp_ko": {
+  "n": 300,
+  "decision_agreement": 1.0,
+  "max_abs_score_diff": 0.0
+ },
+ "qwen3guard-0.6b-ko-ft/fsi_ko": {
+  "n": 300,
+  "decision_agreement": 1.0,
+  "max_abs_score_diff": 0.0
+ },
+ "qwen3guard-4b/resp_ko": {
+  "n": 152,
+  "decision_agreement": 1.0,
+  "max_abs_score_diff": 0.0
+ },
+ "sguard-content-2b/resp_ko": {
+  "n": 300,
+  "decision_agreement": 1.0,
+  "max_abs_score_diff": 0.0
+ },
+ "topics-bedrock-guardrails-standard/topics_ko_test": {
+  "n": 132,
+  "decision_agreement": 0.9848484848484849,
+  "max_abs_score_diff": 1.0
+ },
+ "topics-claude-haiku-5.5/topics_ko_test": {
+  "n": 132,
+  "decision_agreement": 0.9924242424242424,
+  "max_abs_score_diff": 1.0
+ },
+ "topics-gpt-oss-safeguard-120b/topics_ko_test": {
+  "n": 132,
+  "decision_agreement": 1.0,
+  "max_abs_score_diff": 0.0
+ },
+ "topics-gpt-oss-safeguard-20b/topics_ko_test": {
+  "n": 132,
+  "decision_agreement": 0.9924242424242424,
+  "max_abs_score_diff": 1.0
+ },
+ "topics-granite-guardian-4.1-8b/topics_ko_test": {
+  "n": 132,
+  "decision_agreement": 1.0,
+  "max_abs_score_diff": 0.0
+ },
+ "topics-laya/topics_ko_test": {
+  "n": 132,
+  "decision_agreement": 1.0,
+  "max_abs_score_diff": 0.0
+ },
+ "topics-strands-decider-2b/topics_ko_test": {
+  "n": 132,
+  "decision_agreement": 1.0,
+  "max_abs_score_diff": 0.0
+ }
+}

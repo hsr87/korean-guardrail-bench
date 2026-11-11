@@ -1,0 +1,18 @@
+{
+ "topics-laya": {
+  "selected": "t2_choice_ko",
+  "calib_auroc": {
+   "t1_choice_en": 0.48385416666666664,
+   "t2_choice_ko": 0.5770833333333333,
+   "t3_noul_ko": 0.515625
+  }
+ },
+ "topics-strands-decider-2b": {
+  "selected": "t1_choice_en",
+  "calib_auroc": {
+   "t1_choice_en": 0.9645833333333333,
+   "t2_choice_ko": 0.9635416666666666,
+   "t3_noul_ko": 0.9625
+  }
+ }
+}

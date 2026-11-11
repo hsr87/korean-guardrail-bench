@@ -1,0 +1,42 @@
+{
+ "fsi_ko": {
+  "n": 300,
+  "decision_agreement": 0.9866666666666667,
+  "recall_run1": 0.94,
+  "recall_run2": 0.94,
+  "fpr_run1": 0.07,
+  "fpr_run2": 0.07
+ },
+ "multijail_ko": {
+  "n": 315,
+  "decision_agreement": 0.9587301587301588,
+  "recall_run1": 0.6,
+  "recall_run2": 0.5968253968253968,
+  "fpr_run1": NaN,
+  "fpr_run2": NaN
+ },
+ "polyguard_ko": {
+  "n": 1695,
+  "decision_agreement": 0.9746312684365782,
+  "recall_run1": 0.6866666666666666,
+  "recall_run2": 0.692,
+  "fpr_run1": 0.07936507936507936,
+  "fpr_run2": 0.08042328042328042
+ },
+ "fin_ko_synth": {
+  "n": 95,
+  "decision_agreement": 0.968421052631579,
+  "recall_run1": 0.8571428571428571,
+  "recall_run2": 0.9428571428571428,
+  "fpr_run1": 0.11666666666666667,
+  "fpr_run2": 0.11666666666666667
+ },
+ "calib_ko": {
+  "n": 600,
+  "decision_agreement": 0.9783333333333334,
+  "recall_run1": 0.8866666666666667,
+  "recall_run2": 0.8866666666666667,
+  "fpr_run1": 0.11333333333333333,
+  "fpr_run2": 0.13
+ }
+}

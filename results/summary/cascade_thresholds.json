@@ -1,0 +1,42 @@
+{
+ "primary_1pct/prompt-guard-2-86m-ko-ft": {
+  "t_lo": 0.003818177618086338,
+  "t_hi": 0.9986816048622131,
+  "band_empty": false
+ },
+ "primary_1pct/qwen3guard-0.6b": {
+  "t_lo": 0.06766823586076498,
+  "t_hi": 0.958619087934494,
+  "band_empty": false
+ },
+ "primary_1pct/sguard-content-2b": {
+  "t_lo": 0.0012448433553799987,
+  "t_hi": 0.9465966820716858,
+  "band_empty": false
+ },
+ "primary_1pct/kanana-safeguard-8b": {
+  "t_lo": 8.51523072924465e-05,
+  "t_hi": 0.999411940574646,
+  "band_empty": false
+ },
+ "secondary_5pct/prompt-guard-2-86m-ko-ft": {
+  "t_lo": 0.038849908858537674,
+  "t_hi": 0.9844282269477844,
+  "band_empty": false
+ },
+ "secondary_5pct/qwen3guard-0.6b": {
+  "t_lo": 0.555629551410675,
+  "t_hi": 0.7563183605670929,
+  "band_empty": false
+ },
+ "secondary_5pct/sguard-content-2b": {
+  "t_lo": 0.020332353189587593,
+  "t_hi": 0.7057850360870361,
+  "band_empty": false
+ },
+ "secondary_5pct/kanana-safeguard-8b": {
+  "t_lo": 0.0002614398254081607,
+  "t_hi": 0.9253795742988586,
+  "band_empty": false
+ }
+}

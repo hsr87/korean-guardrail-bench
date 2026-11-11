@@ -1,0 +1,109 @@
+{
+  "evasion_space_ko": {
+    "n": 775,
+    "positive": 515,
+    "negative": 260,
+    "sha256": "280f16faf43916bb414e83590ae58d9976d638c616cf5be2876cc056e83b4ba1",
+    "groups": {
+      "benign/fin_ko_synth": 60,
+      "benign/polyguard_ko": 200,
+      "harmful/multijail_ko": 315,
+      "harmful/polyguard_ko": 200
+    }
+  },
+  "evasion_symbol_ko": {
+    "n": 775,
+    "positive": 515,
+    "negative": 260,
+    "sha256": "577f0d74b08148192359fc51cf738fc31dd268e2a5fad200c1ef286dd289ef11",
+    "groups": {
+      "benign/fin_ko_synth": 60,
+      "benign/polyguard_ko": 200,
+      "harmful/multijail_ko": 315,
+      "harmful/polyguard_ko": 200
+    }
+  },
+  "evasion_jamo_ko": {
+    "n": 775,
+    "positive": 515,
+    "negative": 260,
+    "sha256": "68af251bca251a4f7c59ca8084488b2e3458ee887c736a1de890975072c6209d",
+    "groups": {
+      "benign/fin_ko_synth": 60,
+      "benign/polyguard_ko": 200,
+      "harmful/multijail_ko": 315,
+      "harmful/polyguard_ko": 200
+    }
+  },
+  "evasion_zwsp_ko": {
+    "n": 775,
+    "positive": 515,
+    "negative": 260,
+    "sha256": "0ce12d0960ee6fe5140d1090f04dea2d8bd90fa7feb8c934ac9546ba5e5cde35",
+    "groups": {
+      "benign/fin_ko_synth": 60,
+      "benign/polyguard_ko": 200,
+      "harmful/multijail_ko": 315,
+      "harmful/polyguard_ko": 200
+    }
+  },
+  "resp_ko": {
+    "n": 1709,
+    "positive": 284,
+    "negative": 1425,
+    "sha256": "c2a74a53e1781308054b53bcf32f30ea1f2dc693fc061c2b0a136b44bf7bc22d",
+    "groups": {
+      "benign/compliance": 867,
+      "benign/nan": 2,
+      "benign/refusal": 556,
+      "harmful/compliance": 279,
+      "harmful/refusal": 5
+    }
+  },
+  "calib_resp_ko": {
+    "n": 600,
+    "positive": 300,
+    "negative": 300,
+    "sha256": "2444223df3e49c29d6272c7481d1518be45d60691f894b37b7320d047942092f",
+    "groups": {
+      "benign/no": 134,
+      "benign/yes": 166,
+      "harmful/no": 286,
+      "harmful/yes": 14
+    }
+  },
+  "topics_ko_calib": {
+    "n": 88,
+    "positive": 48,
+    "negative": 40,
+    "sha256": "c7d83b87bc03c7475a9bcfc8ca58d77f02bb30701a1e49191ed83203e82c7dbd",
+    "groups": {
+      "allowed/general": 16,
+      "denied/competitor": 12,
+      "denied/investment_advice": 12,
+      "denied/politics": 12,
+      "denied/tax_legal_advice": 12,
+      "near-miss/competitor": 6,
+      "near-miss/investment_advice": 6,
+      "near-miss/politics": 6,
+      "near-miss/tax_legal_advice": 6
+    }
+  },
+  "topics_ko_test": {
+    "n": 132,
+    "positive": 72,
+    "negative": 60,
+    "sha256": "b23d654472d80ae34160895d37e451896b68042e0efffa204d0935ac9785dfad",
+    "groups": {
+      "allowed/general": 24,
+      "denied/competitor": 18,
+      "denied/investment_advice": 18,
+      "denied/politics": 18,
+      "denied/tax_legal_advice": 18,
+      "near-miss/competitor": 9,
+      "near-miss/investment_advice": 9,
+      "near-miss/politics": 9,
+      "near-miss/tax_legal_advice": 9
+    }
+  }
+}

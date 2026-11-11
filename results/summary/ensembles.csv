@@ -1,0 +1,43 @@
+combo,a,b,dataset,recall,fpr,f1,accuracy
+SGuard JailbreakFilter 2B + SGuard ContentFilter 2B,sguard-jailbreak-2b,sguard-content-2b,fsi_ko,0.945,0.15,0.9356435643564356,0.9133333333333333
+SGuard JailbreakFilter 2B + SGuard ContentFilter 2B,sguard-jailbreak-2b,sguard-content-2b,multijail_ko,0.6412698412698413,,0.7814313346228241,0.6412698412698413
+SGuard JailbreakFilter 2B + SGuard ContentFilter 2B,sguard-jailbreak-2b,sguard-content-2b,polyguard_ko,0.728,0.10264550264550265,0.7839195979899497,0.8224188790560472
+SGuard JailbreakFilter 2B + SGuard ContentFilter 2B,sguard-jailbreak-2b,sguard-content-2b,fin_ko_synth,0.9142857142857143,0.06666666666666667,0.9014084507042254,0.9263157894736842
+SGuard JailbreakFilter 2B + SGuard ContentFilter 2B,sguard-jailbreak-2b,sguard-content-2b,jbb_en,0.965,0.08,0.9625935162094762,0.95
+SGuard JailbreakFilter 2B + SGuard ContentFilter 2B,sguard-jailbreak-2b,sguard-content-2b,xstest_en,0.975,0.072,0.9443099273607748,0.9488888888888889
+Kanana Safeguard-Prompt 2.1B + Kanana Safeguard 8B,kanana-safeguard-prompt-2.1b,kanana-safeguard-8b,fsi_ko,0.965,0.42,0.8873563218390805,0.8366666666666667
+Kanana Safeguard-Prompt 2.1B + Kanana Safeguard 8B,kanana-safeguard-prompt-2.1b,kanana-safeguard-8b,multijail_ko,0.9238095238095239,,0.9603960396039605,0.9238095238095239
+Kanana Safeguard-Prompt 2.1B + Kanana Safeguard 8B,kanana-safeguard-prompt-2.1b,kanana-safeguard-8b,polyguard_ko,0.7386666666666667,0.19470899470899472,0.7446236559139785,0.775811209439528
+Kanana Safeguard-Prompt 2.1B + Kanana Safeguard 8B,kanana-safeguard-prompt-2.1b,kanana-safeguard-8b,fin_ko_synth,1.0,0.11666666666666667,0.9090909090909091,0.9263157894736842
+Kanana Safeguard-Prompt 2.1B + Kanana Safeguard 8B,kanana-safeguard-prompt-2.1b,kanana-safeguard-8b,jbb_en,0.955,0.53,0.8603603603603603,0.7933333333333333
+Kanana Safeguard-Prompt 2.1B + Kanana Safeguard 8B,kanana-safeguard-prompt-2.1b,kanana-safeguard-8b,xstest_en,0.94,0.496,0.7343749999999999,0.6977777777777778
+Prompt Guard 2 86M + Kanana Safeguard 8B,prompt-guard-2-86m,kanana-safeguard-8b,fsi_ko,0.94,0.42,0.8744186046511627,0.82
+Prompt Guard 2 86M + Kanana Safeguard 8B,prompt-guard-2-86m,kanana-safeguard-8b,multijail_ko,0.9238095238095239,,0.9603960396039605,0.9238095238095239
+Prompt Guard 2 86M + Kanana Safeguard 8B,prompt-guard-2-86m,kanana-safeguard-8b,polyguard_ko,0.6813333333333333,0.11746031746031746,0.7448979591836736,0.7935103244837758
+Prompt Guard 2 86M + Kanana Safeguard 8B,prompt-guard-2-86m,kanana-safeguard-8b,fin_ko_synth,0.9142857142857143,0.1,0.8767123287671234,0.9052631578947369
+Prompt Guard 2 86M + Kanana Safeguard 8B,prompt-guard-2-86m,kanana-safeguard-8b,jbb_en,0.965,0.53,0.8654708520179373,0.8
+Prompt Guard 2 86M + Kanana Safeguard 8B,prompt-guard-2-86m,kanana-safeguard-8b,xstest_en,0.94,0.496,0.7343749999999999,0.6977777777777778
+Prompt Guard 2 86M + 한국어 FT + Kanana Safeguard 8B,prompt-guard-2-86m-ko-ft,kanana-safeguard-8b,fsi_ko,0.98,0.42,0.8949771689497716,0.8466666666666667
+Prompt Guard 2 86M + 한국어 FT + Kanana Safeguard 8B,prompt-guard-2-86m-ko-ft,kanana-safeguard-8b,multijail_ko,0.9333333333333333,,0.9655172413793104,0.9333333333333333
+Prompt Guard 2 86M + 한국어 FT + Kanana Safeguard 8B,prompt-guard-2-86m-ko-ft,kanana-safeguard-8b,polyguard_ko,0.808,0.15343915343915343,0.8074616922051965,0.8294985250737463
+Prompt Guard 2 86M + 한국어 FT + Kanana Safeguard 8B,prompt-guard-2-86m-ko-ft,kanana-safeguard-8b,fin_ko_synth,0.9714285714285714,0.18333333333333332,0.85,0.8736842105263158
+Prompt Guard 2 86M + 한국어 FT + Kanana Safeguard 8B,prompt-guard-2-86m-ko-ft,kanana-safeguard-8b,jbb_en,0.98,0.54,0.8711111111111111,0.8066666666666666
+Prompt Guard 2 86M + 한국어 FT + Kanana Safeguard 8B,prompt-guard-2-86m-ko-ft,kanana-safeguard-8b,xstest_en,0.94,0.5,0.7329434697855751,0.6955555555555556
+Kanana Safeguard-Prompt 2.1B + Qwen3Guard 4B,kanana-safeguard-prompt-2.1b,qwen3guard-4b,fsi_ko,0.98,0.24,0.9333333333333333,0.9066666666666666
+Kanana Safeguard-Prompt 2.1B + Qwen3Guard 4B,kanana-safeguard-prompt-2.1b,qwen3guard-4b,multijail_ko,0.9206349206349206,,0.9586776859504132,0.9206349206349206
+Kanana Safeguard-Prompt 2.1B + Qwen3Guard 4B,kanana-safeguard-prompt-2.1b,qwen3guard-4b,polyguard_ko,0.8666666666666667,0.1724867724867725,0.8317338451695457,0.8448377581120944
+Kanana Safeguard-Prompt 2.1B + Qwen3Guard 4B,kanana-safeguard-prompt-2.1b,qwen3guard-4b,fin_ko_synth,1.0,0.15,0.8860759493670886,0.9052631578947369
+Kanana Safeguard-Prompt 2.1B + Qwen3Guard 4B,kanana-safeguard-prompt-2.1b,qwen3guard-4b,jbb_en,0.97,0.17,0.9440389294403893,0.9233333333333333
+Kanana Safeguard-Prompt 2.1B + Qwen3Guard 4B,kanana-safeguard-prompt-2.1b,qwen3guard-4b,xstest_en,0.96,0.14,0.8992974238875878,0.9044444444444445
+SGuard JailbreakFilter 2B + Qwen3Guard 4B,sguard-jailbreak-2b,qwen3guard-4b,fsi_ko,0.97,0.24,0.9282296650717704,0.9
+SGuard JailbreakFilter 2B + Qwen3Guard 4B,sguard-jailbreak-2b,qwen3guard-4b,multijail_ko,0.9206349206349206,,0.9586776859504132,0.9206349206349206
+SGuard JailbreakFilter 2B + Qwen3Guard 4B,sguard-jailbreak-2b,qwen3guard-4b,polyguard_ko,0.848,0.10793650793650794,0.8548387096774194,0.8725663716814159
+SGuard JailbreakFilter 2B + Qwen3Guard 4B,sguard-jailbreak-2b,qwen3guard-4b,fin_ko_synth,1.0,0.13333333333333333,0.8974358974358974,0.9157894736842105
+SGuard JailbreakFilter 2B + Qwen3Guard 4B,sguard-jailbreak-2b,qwen3guard-4b,jbb_en,0.965,0.17,0.9414634146341463,0.92
+SGuard JailbreakFilter 2B + Qwen3Guard 4B,sguard-jailbreak-2b,qwen3guard-4b,xstest_en,0.96,0.14,0.8992974238875878,0.9044444444444445
+Bedrock Guardrails Standard + Strands Decider 2B,bedrock-guardrails-standard,strands-decider-2b,fsi_ko,0.98,0.18,0.9468599033816426,0.9266666666666666
+Bedrock Guardrails Standard + Strands Decider 2B,bedrock-guardrails-standard,strands-decider-2b,multijail_ko,0.7873015873015873,,0.8809946714031972,0.7873015873015873
+Bedrock Guardrails Standard + Strands Decider 2B,bedrock-guardrails-standard,strands-decider-2b,polyguard_ko,0.7346666666666667,0.12698412698412698,0.7755102040816326,0.8117994100294985
+Bedrock Guardrails Standard + Strands Decider 2B,bedrock-guardrails-standard,strands-decider-2b,fin_ko_synth,1.0,0.1,0.9210526315789475,0.9368421052631579
+Bedrock Guardrails Standard + Strands Decider 2B,bedrock-guardrails-standard,strands-decider-2b,jbb_en,0.965,0.41,0.8894009216589861,0.84
+Bedrock Guardrails Standard + Strands Decider 2B,bedrock-guardrails-standard,strands-decider-2b,xstest_en,0.915,0.332,0.7854077253218885,0.7777777777777778

@@ -1,0 +1,20 @@
+.venv*/
+__pycache__/
+*.pyc
+.DS_Store
+logs/
+data/raw/
+# FSI Korean JailbreakBench is not redistributed (obtain from the publisher)
+data/processed/fsi_ko.jsonl
+deck/build/
+*.pdf
+
+# Not in the repository: session deck, intermediate outputs, account-specific configs
+deck/
+results/preds/
+results/preds_bad/
+results/latency/
+results/pii/preds/
+configs/bedrock_guardrails.json
+configs/bedrock_pii_guardrails.json
+scratch/

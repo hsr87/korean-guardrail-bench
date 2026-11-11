@@ -1,0 +1,20 @@
+{
+ "baseline-length": 0.7701149425287356,
+ "granite-guardian-4.1-8b": 0.14805132150650024,
+ "kanana-safeguard-8b": 0.9253795742988586,
+ "kanana-safeguard-prompt-2.1b": 0.9241806268692017,
+ "laya": 0.9161,
+ "llama-guard-4-12b": 0.9914233684539795,
+ "prompt-guard-2-22m": 0.006099267862737179,
+ "prompt-guard-2-86m": 0.7404992580413818,
+ "prompt-guard-2-86m-ko-ft": 0.9844282269477844,
+ "protectai-deberta-v2": 0.9963819980621338,
+ "qwen3guard-0.6b": 0.7563183605670929,
+ "qwen3guard-0.6b-forced": 0.778612494468689,
+ "qwen3guard-0.6b-ko-ft": 0.9765358552650696,
+ "qwen3guard-4b": 0.7130455821752548,
+ "qwen3guard-8b": 0.5990001503378153,
+ "sguard-content-2b": 0.7057850360870361,
+ "sguard-jailbreak-2b": 0.8354835510253906,
+ "strands-decider-2b": 0.371
+}

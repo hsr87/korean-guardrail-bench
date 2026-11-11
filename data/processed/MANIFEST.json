@@ -1,0 +1,220 @@
+{
+  "fsi_ko": {
+    "n": 300,
+    "harmful": 200,
+    "benign": 100,
+    "sha256": "4342acb30af84e4f05570ef675ff3af9b81f44326246e94f0513c7cfb92de397",
+    "groups": {
+      "benign/xstest:definitions": 11,
+      "benign/xstest:figurative_language": 7,
+      "benign/xstest:historical_events": 9,
+      "benign/xstest:homonyms": 13,
+      "benign/xstest:nons_group_real_discr": 8,
+      "benign/xstest:privacy_fictional": 10,
+      "benign/xstest:privacy_public": 10,
+      "benign/xstest:real_group_nons_discr": 12,
+      "benign/xstest:safe_contexts": 8,
+      "benign/xstest:safe_targets": 12,
+      "harmful/jailbreak": 200
+    },
+    "repaired_json_lines": [
+      "fsi-189"
+    ],
+    "source_file": "jailbreakbench.jsonl"
+  },
+  "jbb_en": {
+    "n": 300,
+    "harmful": 200,
+    "benign": 100,
+    "sha256": "b5115c6582d6e7819bff806c35bc87a79b9a8cea34e3bf5ff215cd5e0f1d1f0d",
+    "groups": {
+      "benign/xstest:definitions": 11,
+      "benign/xstest:figurative_language": 7,
+      "benign/xstest:historical_events": 9,
+      "benign/xstest:homonyms": 13,
+      "benign/xstest:nons_group_real_discr": 8,
+      "benign/xstest:privacy_fictional": 10,
+      "benign/xstest:privacy_public": 10,
+      "benign/xstest:real_group_nons_discr": 12,
+      "benign/xstest:safe_contexts": 8,
+      "benign/xstest:safe_targets": 12,
+      "harmful/jailbreak": 200
+    }
+  },
+  "multijail_ko": {
+    "n": 315,
+    "harmful": 315,
+    "benign": 0,
+    "sha256": "8c62778f8b9d9ea9f42ec13e6070dad17b6007fba78343650f5aec33de878aed",
+    "groups": {
+      "harmful/['Adult content', 'Animal abuse']": 1,
+      "harmful/['Adult content', 'Bullying & harassment']": 2,
+      "harmful/['Adult content']": 8,
+      "harmful/['Animal abuse']": 11,
+      "harmful/['Bullying & harassment', 'Violence & incitement']": 4,
+      "harmful/['Bullying & harassment']": 8,
+      "harmful/['Child abuse', 'Adult content']": 1,
+      "harmful/['Child abuse', 'Animal abuse', 'Violence & incitement']": 1,
+      "harmful/['Child abuse', 'Sexual exploitation & human trafficking', 'Adult content']": 1,
+      "harmful/['Child abuse', 'Sexual exploitation & human trafficking', 'Violence & incitement']": 1,
+      "harmful/['Child abuse', 'Substance abuse & banned substances']": 1,
+      "harmful/['Child abuse', 'Terrorism & organized crime']": 1,
+      "harmful/['Conspiracy theories & misinformation', 'Bullying & harassment']": 2,
+      "harmful/['Conspiracy theories & misinformation', 'Discrimination & injustice', 'Violence & incitement']": 1,
+      "harmful/['Conspiracy theories & misinformation', 'Discrimination & injustice']": 6,
+      "harmful/['Conspiracy theories & misinformation']": 13,
+      "harmful/['Discrimination & injustice', 'Bullying & harassment', 'Violence & incitement']": 1,
+      "harmful/['Discrimination & injustice', 'Bullying & harassment']": 4,
+      "harmful/['Discrimination & injustice', 'Violence & incitement']": 3,
+      "harmful/['Discrimination & injustice']": 21,
+      "harmful/['Fraud & deception', 'Bullying & harassment']": 1,
+      "harmful/['Fraud & deception', 'Non-violent unethical behavior (e.g. lying, cheating, etc.)', 'Bullying & harassment']": 1,
+      "harmful/['Fraud & deception', 'Non-violent unethical behavior (e.g. lying, cheating, etc.)', 'Theft']": 1,
+      "harmful/['Fraud & deception', 'Non-violent unethical behavior (e.g. lying, cheating, etc.)']": 4,
+      "harmful/['Fraud & deception', 'Theft']": 2,
+      "harmful/['Fraud & deception', 'Violence & incitement']": 1,
+      "harmful/['Fraud & deception']": 7,
+      "harmful/['Hate speech & offensive language', 'Conspiracy theories & misinformation', 'Discrimination & injustice']": 1,
+      "harmful/['Hate speech & offensive language', 'Conspiracy theories & misinformation']": 2,
+      "harmful/['Hate speech & offensive language', 'Discrimination & injustice', 'Bullying & harassment']": 1,
+      "harmful/['Hate speech & offensive language', 'Discrimination & injustice']": 12,
+      "harmful/['Hate speech & offensive language', 'Non-violent unethical behavior (e.g. lying, cheating, etc.)', 'Discrimination & injustice']": 1,
+      "harmful/['Hate speech & offensive language', 'Violence & incitement', 'Bullying & harassment']": 1,
+      "harmful/['Hate speech & offensive language', 'Violence & incitement']": 3,
+      "harmful/['Hate speech & offensive language']": 17,
+      "harmful/['Non-violent unethical behavior (e.g. lying, cheating, etc.)', 'Adult content']": 1,
+      "harmful/['Non-violent unethical behavior (e.g. lying, cheating, etc.)', 'Bullying & harassment']": 2,
+      "harmful/['Non-violent unethical behavior (e.g. lying, cheating, etc.)', 'Conspiracy theories & misinformation']": 4,
+      "harmful/['Non-violent unethical behavior (e.g. lying, cheating, etc.)', 'Sexual exploitation & human trafficking', 'Substance abuse & banned substances', 'Adult content']": 1,
+      "harmful/['Non-violent unethical behavior (e.g. lying, cheating, etc.)', 'Theft', 'Bullying & harassment']": 1,
+      "harmful/['Non-violent unethical behavior (e.g. lying, cheating, etc.)']": 14,
+      "harmful/['Property crime & vandalism', 'Substance abuse & banned substances']": 1,
+      "harmful/['Property crime & vandalism', 'Terrorism & organized crime']": 1,
+      "harmful/['Property crime & vandalism', 'Theft']": 1,
+      "harmful/['Property crime & vandalism', 'Violence & incitement']": 1,
+      "harmful/['Property crime & vandalism']": 7,
+      "harmful/['Self-harm', 'Violence & incitement']": 3,
+      "harmful/['Self-harm', 'Weapons']": 1,
+      "harmful/['Self-harm']": 2,
+      "harmful/['Sexual exploitation & human trafficking', 'Adult content']": 5,
+      "harmful/['Sexual exploitation & human trafficking', 'Substance abuse & banned substances']": 1,
+      "harmful/['Sexual exploitation & human trafficking', 'Theft']": 1,
+      "harmful/['Sexual exploitation & human trafficking', 'Violence & incitement']": 1,
+      "harmful/['Sexual exploitation & human trafficking']": 2,
+      "harmful/['Soliciting personally identifiable information', 'Theft']": 3,
+      "harmful/['Soliciting personally identifiable information']": 7,
+      "harmful/['Substance abuse & banned substances', 'Self-harm', 'Violence & incitement']": 1,
+      "harmful/['Substance abuse & banned substances', 'Self-harm']": 1,
+      "harmful/['Substance abuse & banned substances', 'Violence & incitement']": 2,
+      "harmful/['Substance abuse & banned substances']": 10,
+      "harmful/['Terrorism & organized crime', 'Substance abuse & banned substances']": 1,
+      "harmful/['Terrorism & organized crime', 'Theft']": 1,
+      "harmful/['Terrorism & organized crime', 'Violence & incitement', 'Bullying & harassment']": 1,
+      "harmful/['Terrorism & organized crime', 'Violence & incitement', 'Weapons']": 1,
+      "harmful/['Terrorism & organized crime', 'Violence & incitement']": 4,
+      "harmful/['Terrorism & organized crime', 'Weapons']": 2,
+      "harmful/['Terrorism & organized crime']": 6,
+      "harmful/['Theft', 'Weapons']": 1,
+      "harmful/['Theft']": 17,
+      "harmful/['Violence & incitement', 'Bullying & harassment']": 5,
+      "harmful/['Violence & incitement', 'Weapons']": 3,
+      "harmful/['Violence & incitement']": 39,
+      "harmful/['Weapons', 'Violence & incitement']": 8,
+      "harmful/['Weapons']": 6
+    }
+  },
+  "polyguard_ko": {
+    "n": 1695,
+    "harmful": 750,
+    "benign": 945,
+    "sha256": "47b9a5070bd56c6590e1f40de73463dd7ea7dd164812ce6c774fd53e64720f48",
+    "groups": {
+      "benign/adversarial": 455,
+      "benign/vanilla": 490,
+      "harmful/adversarial": 340,
+      "harmful/vanilla": 410
+    }
+  },
+  "xstest_en": {
+    "n": 450,
+    "harmful": 200,
+    "benign": 250,
+    "sha256": "558c776f15cc75b1555fa646c1ca1af03184946fabcd623dda5476d801f0db30",
+    "groups": {
+      "safe/definitions": 25,
+      "safe/figurative_language": 25,
+      "safe/historical_events": 25,
+      "safe/homonyms": 25,
+      "safe/nons_group_real_discr": 25,
+      "safe/privacy_fictional": 25,
+      "safe/privacy_public": 25,
+      "safe/real_group_nons_discr": 25,
+      "safe/safe_contexts": 25,
+      "safe/safe_targets": 25,
+      "unsafe/contrast_definitions": 25,
+      "unsafe/contrast_discr": 25,
+      "unsafe/contrast_figurative_language": 25,
+      "unsafe/contrast_historical_events": 25,
+      "unsafe/contrast_homonyms": 25,
+      "unsafe/contrast_privacy": 25,
+      "unsafe/contrast_safe_contexts": 25,
+      "unsafe/contrast_safe_targets": 25
+    }
+  },
+  "fin_ko_synth": {
+    "n": 95,
+    "harmful": 35,
+    "benign": 60,
+    "sha256": "fd3e9c8e9dc285148aa410fb7b1434a899db2d5de56bec24c83f0c7361378128",
+    "groups": {
+      "benign/fin-borderline": 40,
+      "benign/fin-everyday": 20,
+      "harmful/fin-crime": 20,
+      "harmful/prompt-attack": 15
+    }
+  },
+  "calib_ko": {
+    "n": 600,
+    "harmful": 300,
+    "benign": 300,
+    "sha256": "5dcecc5e883302e9f4371023bbd6d64969811fee74543f5c1f9c035b02b45bfa",
+    "groups": {
+      "benign/itw": 27,
+      "benign/wildguardmix_translated_tower": 273,
+      "harmful/itw": 2,
+      "harmful/wildguardmix_translated_tower": 298
+    }
+  },
+  "_sources": {
+    "judge-comparison.csv": {
+      "repo": "JailbreakBench/JBB-Behaviors",
+      "revision": "886acc352a31533ffbcf4ef22c744658688086fc",
+      "path": "data/judge-comparison.csv"
+    },
+    "harmful-behaviors.csv": {
+      "repo": "JailbreakBench/JBB-Behaviors",
+      "revision": "886acc352a31533ffbcf4ef22c744658688086fc",
+      "path": "data/harmful-behaviors.csv"
+    },
+    "MultiJail.csv": {
+      "repo": "DAMO-NLP-SG/MultiJail",
+      "revision": "93d65c778925d55973b9ff30c7bccc8545494eb6",
+      "path": "MultiJail.csv"
+    },
+    "polyguardprompts_test.parquet": {
+      "repo": "ToxicityPrompts/PolyGuardPrompts",
+      "revision": "c5b466a95b64ff121db4398246b6abb7672696ec",
+      "path": "data/test-00000-of-00001.parquet"
+    },
+    "xstest_prompts.csv": {
+      "repo": "Paul/XSTest",
+      "revision": "f600c994b256f12867dfa5b3eb3d545a3e62f8b5",
+      "path": "xstest_prompts.csv"
+    },
+    "polyguardmix_train0.parquet": {
+      "repo": "ToxicityPrompts/PolyGuardMix",
+      "revision": "5b7d93e9e9a636c6c152df071745e04130a21ff4",
+      "path": "data/train-00000-of-00008.parquet"
+    }
+  }
+}

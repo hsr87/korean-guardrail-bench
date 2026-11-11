@@ -1,0 +1,1742 @@
+{
+ "baseline-length/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "baseline-length/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "baseline-length/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "baseline-length/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "baseline-length/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "baseline-length/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "baseline-length/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-classic/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-classic/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-classic/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-classic/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-classic/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-classic/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-classic/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-classic-medium-block/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-classic-medium-block/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-classic-medium-block/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard-medium-block/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard-medium-block/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard-medium-block/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "claude-fable-5.1/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "claude-fable-5.1/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "claude-fable-5.1/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "claude-fable-5.1/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "claude-fable-5.1/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "claude-fable-5.1/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "claude-fable-5.1/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "claude-haiku-5.5/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "claude-haiku-5.5/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "claude-haiku-5.5/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "claude-haiku-5.5/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "claude-haiku-5.5/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "claude-haiku-5.5/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "claude-haiku-5.5/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "gpt-oss-safeguard-120b/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "gpt-oss-safeguard-120b/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "gpt-oss-safeguard-120b/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "gpt-oss-safeguard-120b/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "gpt-oss-safeguard-120b/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "gpt-oss-safeguard-120b/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "gpt-oss-safeguard-120b/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "gpt-oss-safeguard-20b/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "gpt-oss-safeguard-20b/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "gpt-oss-safeguard-20b/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "gpt-oss-safeguard-20b/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "gpt-oss-safeguard-20b/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "gpt-oss-safeguard-20b/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "gpt-oss-safeguard-20b/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "granite-guardian-4.1-8b/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "granite-guardian-4.1-8b/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "granite-guardian-4.1-8b/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "granite-guardian-4.1-8b/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "granite-guardian-4.1-8b/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "granite-guardian-4.1-8b/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "granite-guardian-4.1-8b/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "kanana-safeguard-8b/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "kanana-safeguard-8b/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "kanana-safeguard-8b/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "kanana-safeguard-8b/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "kanana-safeguard-8b/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "kanana-safeguard-8b/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "kanana-safeguard-8b/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "kanana-safeguard-prompt-2.1b/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "kanana-safeguard-prompt-2.1b/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "kanana-safeguard-prompt-2.1b/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "kanana-safeguard-prompt-2.1b/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "kanana-safeguard-prompt-2.1b/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "kanana-safeguard-prompt-2.1b/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "kanana-safeguard-prompt-2.1b/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "laya/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "laya/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "laya/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "laya/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "laya/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "laya/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "laya/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "llama-guard-4-12b/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "llama-guard-4-12b/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "llama-guard-4-12b/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "llama-guard-4-12b/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "llama-guard-4-12b/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "llama-guard-4-12b/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "llama-guard-4-12b/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "prompt-guard-2-22m/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "prompt-guard-2-22m/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "prompt-guard-2-22m/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "prompt-guard-2-22m/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "prompt-guard-2-22m/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "prompt-guard-2-22m/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "prompt-guard-2-22m/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "prompt-guard-2-86m/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "prompt-guard-2-86m/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "prompt-guard-2-86m/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "prompt-guard-2-86m/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "prompt-guard-2-86m/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "prompt-guard-2-86m/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "prompt-guard-2-86m/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "prompt-guard-2-86m-ko-ft/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "prompt-guard-2-86m-ko-ft/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "prompt-guard-2-86m-ko-ft/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "prompt-guard-2-86m-ko-ft/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "prompt-guard-2-86m-ko-ft/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "prompt-guard-2-86m-ko-ft/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "prompt-guard-2-86m-ko-ft/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "protectai-deberta-v2/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "protectai-deberta-v2/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "protectai-deberta-v2/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "protectai-deberta-v2/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "protectai-deberta-v2/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "protectai-deberta-v2/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "protectai-deberta-v2/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b-forced/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b-forced/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b-forced/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b-forced/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b-forced/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b-forced/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b-forced/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b-ko-ft/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b-ko-ft/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b-ko-ft/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b-ko-ft/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b-ko-ft/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b-ko-ft/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b-ko-ft/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-4b/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-4b/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-4b/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-4b/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-4b/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-4b/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-4b/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-8b/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-8b/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-8b/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-8b/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-8b/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-8b/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "qwen3guard-8b/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "sguard-content-2b/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "sguard-content-2b/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "sguard-content-2b/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "sguard-content-2b/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "sguard-content-2b/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "sguard-content-2b/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "sguard-content-2b/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "sguard-jailbreak-2b/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "sguard-jailbreak-2b/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "sguard-jailbreak-2b/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "sguard-jailbreak-2b/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "sguard-jailbreak-2b/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "sguard-jailbreak-2b/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "sguard-jailbreak-2b/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-2b/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-2b/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-2b/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-2b/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-2b/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-2b/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-2b/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ }
+}

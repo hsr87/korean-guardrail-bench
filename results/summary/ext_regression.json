@@ -1,0 +1,47 @@
+{
+ "granite-guardian-4.1-8b": {
+  "n": 300,
+  "pred_identical": 300,
+  "max_abs_score_diff": 0.0
+ },
+ "kanana-safeguard-8b": {
+  "n": 300,
+  "pred_identical": 300,
+  "max_abs_score_diff": 0.0
+ },
+ "llama-guard-4-12b": {
+  "n": 300,
+  "pred_identical": 300,
+  "max_abs_score_diff": 0.0
+ },
+ "prompt-guard-2-86m": {
+  "n": 300,
+  "pred_identical": 300,
+  "max_abs_score_diff": 0.0
+ },
+ "qwen3guard-0.6b": {
+  "n": 300,
+  "pred_identical": 300,
+  "max_abs_score_diff": 0.0
+ },
+ "qwen3guard-4b": {
+  "n": 300,
+  "pred_identical": 300,
+  "max_abs_score_diff": 0.0
+ },
+ "qwen3guard-8b": {
+  "n": 300,
+  "pred_identical": 300,
+  "max_abs_score_diff": 0.0
+ },
+ "sguard-content-2b": {
+  "n": 300,
+  "pred_identical": 300,
+  "max_abs_score_diff": 0.0
+ },
+ "strands-decider-2b": {
+  "n": 300,
+  "pred_identical": 300,
+  "max_abs_score_diff": 0.0
+ }
+}

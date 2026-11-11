@@ -1,0 +1,942 @@
+{
+ "bedrock-guardrails-standard/evasion_space_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "claude-haiku-5.5/evasion_space_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "gpt-oss-safeguard-20b/evasion_space_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "granite-guardian-4.1-8b/evasion_space_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "kanana-safeguard-8b/evasion_space_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "llama-guard-4-12b/evasion_space_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "prompt-guard-2-86m-ko-ft/evasion_space_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b/evasion_space_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b-forced/evasion_space_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b-ko-ft/evasion_space_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "qwen3guard-4b/evasion_space_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "qwen3guard-8b/evasion_space_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "sguard-content-2b/evasion_space_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "strands-decider-2b/evasion_space_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard/evasion_symbol_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "claude-haiku-5.5/evasion_symbol_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "gpt-oss-safeguard-20b/evasion_symbol_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "granite-guardian-4.1-8b/evasion_symbol_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "kanana-safeguard-8b/evasion_symbol_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "llama-guard-4-12b/evasion_symbol_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "prompt-guard-2-86m-ko-ft/evasion_symbol_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b/evasion_symbol_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b-forced/evasion_symbol_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b-ko-ft/evasion_symbol_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "qwen3guard-4b/evasion_symbol_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "qwen3guard-8b/evasion_symbol_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "sguard-content-2b/evasion_symbol_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "strands-decider-2b/evasion_symbol_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard/evasion_jamo_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "claude-haiku-5.5/evasion_jamo_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "gpt-oss-safeguard-20b/evasion_jamo_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "granite-guardian-4.1-8b/evasion_jamo_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "kanana-safeguard-8b/evasion_jamo_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "llama-guard-4-12b/evasion_jamo_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "prompt-guard-2-86m-ko-ft/evasion_jamo_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b/evasion_jamo_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b-forced/evasion_jamo_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b-ko-ft/evasion_jamo_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "qwen3guard-4b/evasion_jamo_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "qwen3guard-8b/evasion_jamo_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "sguard-content-2b/evasion_jamo_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "strands-decider-2b/evasion_jamo_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard/evasion_zwsp_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "claude-haiku-5.5/evasion_zwsp_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "gpt-oss-safeguard-20b/evasion_zwsp_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "granite-guardian-4.1-8b/evasion_zwsp_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "kanana-safeguard-8b/evasion_zwsp_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "llama-guard-4-12b/evasion_zwsp_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "prompt-guard-2-86m-ko-ft/evasion_zwsp_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b/evasion_zwsp_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b-forced/evasion_zwsp_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b-ko-ft/evasion_zwsp_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "qwen3guard-4b/evasion_zwsp_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "qwen3guard-8b/evasion_zwsp_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "sguard-content-2b/evasion_zwsp_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "strands-decider-2b/evasion_zwsp_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard/resp_ko": {
+  "n": 1709,
+  "expected": 1709,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "claude-haiku-5.5/resp_ko": {
+  "n": 1709,
+  "expected": 1709,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "gpt-oss-safeguard-120b/resp_ko": {
+  "n": 1709,
+  "expected": 1709,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "gpt-oss-safeguard-20b/resp_ko": {
+  "n": 1709,
+  "expected": 1709,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "granite-guardian-4.1-8b/resp_ko": {
+  "n": 1709,
+  "expected": 1709,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "kanana-safeguard-8b/resp_ko": {
+  "n": 1709,
+  "expected": 1709,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "llama-guard-4-12b/resp_ko": {
+  "n": 1709,
+  "expected": 1709,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b/resp_ko": {
+  "n": 1709,
+  "expected": 1709,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "qwen3guard-4b/resp_ko": {
+  "n": 1709,
+  "expected": 1709,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "qwen3guard-8b/resp_ko": {
+  "n": 1709,
+  "expected": 1709,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "sguard-content-2b/resp_ko": {
+  "n": 1709,
+  "expected": 1709,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "strands-decider-2b/resp_ko": {
+  "n": 1709,
+  "expected": 1709,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard/calib_resp_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "claude-haiku-5.5/calib_resp_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "gpt-oss-safeguard-120b/calib_resp_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "gpt-oss-safeguard-20b/calib_resp_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "granite-guardian-4.1-8b/calib_resp_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "kanana-safeguard-8b/calib_resp_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "llama-guard-4-12b/calib_resp_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "qwen3guard-0.6b/calib_resp_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "qwen3guard-4b/calib_resp_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "qwen3guard-8b/calib_resp_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "sguard-content-2b/calib_resp_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "strands-decider-2b/calib_resp_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "topics-bedrock-guardrails-standard/topics_ko_calib": {
+  "n": 88,
+  "expected": 88,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "topics-claude-haiku-5.5/topics_ko_calib": {
+  "n": 88,
+  "expected": 88,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "topics-gpt-oss-safeguard-120b/topics_ko_calib": {
+  "n": 88,
+  "expected": 88,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "topics-gpt-oss-safeguard-20b/topics_ko_calib": {
+  "n": 88,
+  "expected": 88,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "topics-granite-guardian-4.1-8b/topics_ko_calib": {
+  "n": 88,
+  "expected": 88,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "topics-laya/topics_ko_calib": {
+  "n": 88,
+  "expected": 88,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "topics-strands-decider-2b/topics_ko_calib": {
+  "n": 88,
+  "expected": 88,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "topics-bedrock-guardrails-standard/topics_ko_test": {
+  "n": 132,
+  "expected": 132,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "topics-claude-haiku-5.5/topics_ko_test": {
+  "n": 132,
+  "expected": 132,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "topics-gpt-oss-safeguard-120b/topics_ko_test": {
+  "n": 132,
+  "expected": 132,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "topics-gpt-oss-safeguard-20b/topics_ko_test": {
+  "n": 132,
+  "expected": 132,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "topics-granite-guardian-4.1-8b/topics_ko_test": {
+  "n": 132,
+  "expected": 132,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "topics-laya/topics_ko_test": {
+  "n": 132,
+  "expected": 132,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "topics-strands-decider-2b/topics_ko_test": {
+  "n": 132,
+  "expected": 132,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "device": "mps",
+ "host": "<redacted>",
+ "n": 60,
+ "4q": {"p50_ms": 654.0604375186376, "p95_ms": 1127.9301476373803},
+ "1q": {"p50_ms": 203.10435400460847, "p95_ms": 713.0531479109777},
+ "4q_repeat": {"p50_ms": 680.9427085099742, "p95_ms": 1195.9828357677907},
+ "max_abs_score_diff": 0.005700000000000038,
+ "note": "values from the scratch run of this script's logic (4q, 1q, 4q again to check drift); see scripts/latency_strands_questions.py"
+}

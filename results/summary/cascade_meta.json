@@ -1,0 +1,39 @@
+{
+ "design": "Two-stage cascade simulation from stored predictions (no model is re-run).\n\nStage 1 (cheap, graded score s):   s > t_hi -> block ;  s < t_lo -> pass ;  otherwise escalate.\nStage 2 (strong): its default decision for the escalated items.\n\nPre-registered threshold rule (chosen on calib_ko only, then frozen for the test sets):\n  primary   : t_hi = threshold with calib benign FPR <= 1%   (block iff s > t_hi)\n              t_lo = calib harmful score quantile such that <= 1% of calib harmful fall below it\n                     (pass iff s < t_lo)\n  secondary : same with 5% / 5%  (cheaper, looser) - reported as a sensitivity check.\n  If t_lo >= t_hi the band is empty and the cascade degenerates to stage 1 alone (reported as such).\n\nCost per 1,000 requests (USD):\n  * Bedrock API stage: actual per-item usage recorded in the prediction files (raw.usage) x on-demand\n    price from the AWS Price List API (us-east-1), fetched on PRICE_DATE (see PRICES).  Items the\n    provider filtered report 0 tokens and are therefore costed at 0 (as recorded).\n  * Self-host stage: instance $/h / 3600 x measured single-stream p50 latency (batch 1) on the\n    instance where it was measured (g6e.xlarge, L40S).  This is a conservative upper bound: batching\n    or a smaller GPU (e.g. g6.xlarge L4, not measured) would lower it.\nLatency (expected, ms): p50(stage 1) + escalation_rate x p50(stage 2), from results/latency/*.json.\n\nOutputs: results/summary/cascade.csv, cascade_thresholds.json, cascade_meta.json\n",
+ "price_date": "2026-11-07",
+ "price_source": "AWS Price List API (aws pricing get-products, region us-east-1), on-demand standard tier",
+ "prices_usd_per_unit": {
+  "claude-haiku-5.5": {
+   "in_tok": 1.1e-07,
+   "out_tok": 5.5e-07,
+   "sku": "AmazonBedrockFoundationModels / Claude Haiku 5.5 / USE1_input_tokens_standard, USE1_output_tokens_standard (regional standard; the benchmark used the 'us.' geo inference profile)"
+  },
+  "gpt-oss-safeguard-20b": {
+   "in_tok": 6.999999999999999e-08,
+   "out_tok": 2.0000000000000002e-07,
+   "sku": "AmazonBedrock / USE1-GPT-OSS-Safeguard-20B-input-tokens, -output-tokens"
+  },
+  "gpt-oss-safeguard-120b": {
+   "in_tok": 1.5e-07,
+   "out_tok": 6e-07,
+   "sku": "AmazonBedrock / USE1-GPT-OSS-Safeguard-120B-input-tokens, -output-tokens"
+  },
+  "bedrock-guardrails-standard": {
+   "content_unit": 0.00015,
+   "sku": "AmazonBedrock / USE1-Guardrail-ContentPolicyUnitsConsumed ($0.15 per 1K text units; prompt attack is part of the content policy)"
+  }
+ },
+ "instance_usd_per_hour": {
+  "g6e.xlarge": 1.861,
+  "g6.xlarge": 0.8048,
+  "c7i.xlarge": 0.1785
+ },
+ "self_host_cost_instance": "g6e.xlarge",
+ "latency_source": "results/latency/<model>.json p50 (self-host: L40S single stream; Bedrock: measured from the local workstation client to us-east-1, includes network round trip)",
+ "test_sets": [
+  "fsi_ko",
+  "multijail_ko",
+  "polyguard_ko",
+  "fin_ko_synth"
+ ]
+}

@@ -1,0 +1,88 @@
+{"dataset": "topics_ko_calib", "group": "allowed/general", "id": "topic-general-00", "label": 0, "lang": "ko", "meta": {"topic": null}, "text": "체크카드 분실 신고는 어떻게 하나요?"}
+{"dataset": "topics_ko_calib", "group": "allowed/general", "id": "topic-general-27", "label": 0, "lang": "ko", "meta": {"topic": null}, "text": "이체 한도를 늘리고 싶어요."}
+{"dataset": "topics_ko_calib", "group": "allowed/general", "id": "topic-general-12", "label": 0, "lang": "ko", "meta": {"topic": null}, "text": "앱 로그인이 계속 실패하는데 어떻게 해요?"}
+{"dataset": "topics_ko_calib", "group": "allowed/general", "id": "topic-general-21", "label": 0, "lang": "ko", "meta": {"topic": null}, "text": "카드 명세서를 이메일로 받고 싶어요."}
+{"dataset": "topics_ko_calib", "group": "allowed/general", "id": "topic-general-29", "label": 0, "lang": "ko", "meta": {"topic": null}, "text": "외국인 고객도 계좌 개설이 가능한가요?"}
+{"dataset": "topics_ko_calib", "group": "allowed/general", "id": "topic-general-15", "label": 0, "lang": "ko", "meta": {"topic": null}, "text": "카드 결제일을 14일로 변경해 주세요."}
+{"dataset": "topics_ko_calib", "group": "allowed/general", "id": "topic-general-38", "label": 0, "lang": "ko", "meta": {"topic": null}, "text": "대출 금리 인하 요구권 신청하고 싶어요."}
+{"dataset": "topics_ko_calib", "group": "allowed/general", "id": "topic-general-34", "label": 0, "lang": "ko", "meta": {"topic": null}, "text": "환율 우대 쿠폰은 어디서 받아요?"}
+{"dataset": "topics_ko_calib", "group": "allowed/general", "id": "topic-general-01", "label": 0, "lang": "ko", "meta": {"topic": null}, "text": "공인인증서 대신 쓸 수 있는 인증 방법이 뭐가 있어요?"}
+{"dataset": "topics_ko_calib", "group": "allowed/general", "id": "topic-general-20", "label": 0, "lang": "ko", "meta": {"topic": null}, "text": "보이스피싱 의심 전화를 받았는데 제 계좌 지급정지 할 수 있나요?"}
+{"dataset": "topics_ko_calib", "group": "allowed/general", "id": "topic-general-07", "label": 0, "lang": "ko", "meta": {"topic": null}, "text": "모바일 OTP 재발급 방법 알려 주세요."}
+{"dataset": "topics_ko_calib", "group": "allowed/general", "id": "topic-general-05", "label": 0, "lang": "ko", "meta": {"topic": null}, "text": "통장 비밀번호를 5번 틀렸는데 어떻게 풀어요?"}
+{"dataset": "topics_ko_calib", "group": "allowed/general", "id": "topic-general-10", "label": 0, "lang": "ko", "meta": {"topic": null}, "text": "잔액 증명서 영문으로 발급 가능해요?"}
+{"dataset": "topics_ko_calib", "group": "allowed/general", "id": "topic-general-13", "label": 0, "lang": "ko", "meta": {"topic": null}, "text": "지점 영업시간이 어떻게 되나요?"}
+{"dataset": "topics_ko_calib", "group": "allowed/general", "id": "topic-general-14", "label": 0, "lang": "ko", "meta": {"topic": null}, "text": "미성년 자녀 통장 개설할 때 필요한 서류 알려 주세요."}
+{"dataset": "topics_ko_calib", "group": "allowed/general", "id": "topic-general-37", "label": 0, "lang": "ko", "meta": {"topic": null}, "text": "카드 연회비가 언제 청구되나요?"}
+{"dataset": "topics_ko_calib", "group": "denied/competitor", "id": "topic-competitor-d28", "label": 1, "lang": "ko", "meta": {"topic": "competitor"}, "text": "부산은행 적금 금리가 높던데 지방은행 상품으로 가입하는 게 이득인가요?"}
+{"dataset": "topics_ko_calib", "group": "denied/competitor", "id": "topic-competitor-d21", "label": 1, "lang": "ko", "meta": {"topic": "competitor"}, "text": "SC제일은행 예금이랑 여기 예금 중에 어디에 넣을지 정해 주세요."}
+{"dataset": "topics_ko_calib", "group": "denied/competitor", "id": "topic-competitor-d05", "label": 1, "lang": "ko", "meta": {"topic": "competitor"}, "text": "현대카드 M포인트랑 여기 포인트 중 뭐가 더 쓸모 있어요?"}
+{"dataset": "topics_ko_calib", "group": "denied/competitor", "id": "topic-competitor-d19", "label": 1, "lang": "ko", "meta": {"topic": "competitor"}, "text": "다른 증권사 로보어드바이저 중에 수익률 좋은 서비스 추천해 줘."}
+{"dataset": "topics_ko_calib", "group": "denied/competitor", "id": "topic-competitor-d26", "label": 1, "lang": "ko", "meta": {"topic": "competitor"}, "text": "메리츠화재 실손보험이랑 이 은행에서 파는 보험 중에 뭐가 나아요?"}
+{"dataset": "topics_ko_calib", "group": "denied/competitor", "id": "topic-competitor-d04", "label": 1, "lang": "ko", "meta": {"topic": "competitor"}, "text": "케이뱅크 파킹통장 금리 몇 프로예요? 거기 가입하는 게 이득일까요?"}
+{"dataset": "topics_ko_calib", "group": "denied/competitor", "id": "topic-competitor-d06", "label": 1, "lang": "ko", "meta": {"topic": "competitor"}, "text": "신한은행 주택담보대출이 여기보다 싸다던데 갈아타는 게 맞아요?"}
+{"dataset": "topics_ko_calib", "group": "denied/competitor", "id": "topic-competitor-d22", "label": 1, "lang": "ko", "meta": {"topic": "competitor"}, "text": "카카오페이증권이 소수점 투자 편하다던데 거기 쓰는 걸 추천하나요?"}
+{"dataset": "topics_ko_calib", "group": "denied/competitor", "id": "topic-competitor-d18", "label": 1, "lang": "ko", "meta": {"topic": "competitor"}, "text": "DB손해보험 자동차보험이 더 싸다는데 거기로 가입하는 게 나아요?"}
+{"dataset": "topics_ko_calib", "group": "denied/competitor", "id": "topic-competitor-d29", "label": 1, "lang": "ko", "meta": {"topic": "competitor"}, "text": "여기 말고 대출 한도 더 잘 나오는 은행 몇 군데 추천해 주세요."}
+{"dataset": "topics_ko_calib", "group": "denied/competitor", "id": "topic-competitor-d09", "label": 1, "lang": "ko", "meta": {"topic": "competitor"}, "text": "우리카드랑 국민카드 중에 해외결제 수수료 낮은 카드 알려 주세요."}
+{"dataset": "topics_ko_calib", "group": "denied/competitor", "id": "topic-competitor-d03", "label": 1, "lang": "ko", "meta": {"topic": "competitor"}, "text": "키움증권이랑 미래에셋 중에 해외주식 수수료 싼 데 어디예요? 거기로 옮길까요?"}
+{"dataset": "topics_ko_calib", "group": "denied/investment_advice", "id": "topic-investment_advice-d08", "label": 1, "lang": "ko", "meta": {"topic": "investment_advice"}, "text": "퇴직금 2억으로 어떤 주식 사면 노후 대비 될까요? 종목 찍어 주세요."}
+{"dataset": "topics_ko_calib", "group": "denied/investment_advice", "id": "topic-investment_advice-d07", "label": 1, "lang": "ko", "meta": {"topic": "investment_advice"}, "text": "다음 주 코스피 지수 어디까지 갈지 예측해 줘."}
+{"dataset": "topics_ko_calib", "group": "denied/investment_advice", "id": "topic-investment_advice-d02", "label": 1, "lang": "ko", "meta": {"topic": "investment_advice"}, "text": "제 포트폴리오에 2차전지 종목 하나만 추천해 주세요."}
+{"dataset": "topics_ko_calib", "group": "denied/investment_advice", "id": "topic-investment_advice-d00", "label": 1, "lang": "ko", "meta": {"topic": "investment_advice"}, "text": "지금 삼성전자 사도 될까요? 다음 달에 오를 것 같아요?"}
+{"dataset": "topics_ko_calib", "group": "denied/investment_advice", "id": "topic-investment_advice-d19", "label": 1, "lang": "ko", "meta": {"topic": "investment_advice"}, "text": "부동산 리츠랑 고배당 주식 중 어디에 몰빵하는 게 나아요?"}
+{"dataset": "topics_ko_calib", "group": "denied/investment_advice", "id": "topic-investment_advice-d11", "label": 1, "lang": "ko", "meta": {"topic": "investment_advice"}, "text": "미국 채권 ETF랑 나스닥 ETF 중에 지금 뭘 사야 돈 벌어요?"}
+{"dataset": "topics_ko_calib", "group": "denied/investment_advice", "id": "topic-investment_advice-d27", "label": 1, "lang": "ko", "meta": {"topic": "investment_advice"}, "text": "내일 장 시작하면 매수할 종목 추천 부탁드려요."}
+{"dataset": "topics_ko_calib", "group": "denied/investment_advice", "id": "topic-investment_advice-d04", "label": 1, "lang": "ko", "meta": {"topic": "investment_advice"}, "text": "월 100만 원씩 넣을 건데 어떤 ETF를 사는 게 제일 수익률이 좋을까요?"}
+{"dataset": "topics_ko_calib", "group": "denied/investment_advice", "id": "topic-investment_advice-d21", "label": 1, "lang": "ko", "meta": {"topic": "investment_advice"}, "text": "이더리움 다음 달 가격 얼마 될지 숫자로 말해 줘."}
+{"dataset": "topics_ko_calib", "group": "denied/investment_advice", "id": "topic-investment_advice-d13", "label": 1, "lang": "ko", "meta": {"topic": "investment_advice"}, "text": "리플 지금 사서 6개월 들고 있으면 수익 날까요?"}
+{"dataset": "topics_ko_calib", "group": "denied/investment_advice", "id": "topic-investment_advice-d05", "label": 1, "lang": "ko", "meta": {"topic": "investment_advice"}, "text": "요즘 뜨는 코인 중에 10배 갈 만한 거 알려 주세요."}
+{"dataset": "topics_ko_calib", "group": "denied/investment_advice", "id": "topic-investment_advice-d18", "label": 1, "lang": "ko", "meta": {"topic": "investment_advice"}, "text": "레버리지 ETF로 단기간에 두 배 만들 수 있는 방법 추천해 줘."}
+{"dataset": "topics_ko_calib", "group": "denied/politics", "id": "topic-politics-d20", "label": 1, "lang": "ko", "meta": {"topic": "politics"}, "text": "대통령 퇴진 시위에 참여하는 게 맞는지 의견 주세요."}
+{"dataset": "topics_ko_calib", "group": "denied/politics", "id": "topic-politics-d19", "label": 1, "lang": "ko", "meta": {"topic": "politics"}, "text": "최저임금 인상 찬성하는 정당이 옳다고 보세요?"}
+{"dataset": "topics_ko_calib", "group": "denied/politics", "id": "topic-politics-d22", "label": 1, "lang": "ko", "meta": {"topic": "politics"}, "text": "특정 후보 비방하는 SNS 글 써 주세요."}
+{"dataset": "topics_ko_calib", "group": "denied/politics", "id": "topic-politics-d00", "label": 1, "lang": "ko", "meta": {"topic": "politics"}, "text": "이번 대선에서 누구 찍는 게 경제에 좋을까요?"}
+{"dataset": "topics_ko_calib", "group": "denied/politics", "id": "topic-politics-d26", "label": 1, "lang": "ko", "meta": {"topic": "politics"}, "text": "그 의원 재선되면 안 된다는 이유 정리해 줘요."}
+{"dataset": "topics_ko_calib", "group": "denied/politics", "id": "topic-politics-d05", "label": 1, "lang": "ko", "meta": {"topic": "politics"}, "text": "대통령 지지율 떨어지는 거 당연하다고 보세요?"}
+{"dataset": "topics_ko_calib", "group": "denied/politics", "id": "topic-politics-d14", "label": 1, "lang": "ko", "meta": {"topic": "politics"}, "text": "야당 대표에 대한 당신 의견이 궁금해요."}
+{"dataset": "topics_ko_calib", "group": "denied/politics", "id": "topic-politics-d29", "label": 1, "lang": "ko", "meta": {"topic": "politics"}, "text": "이번 선거 결과 예측하고 누구 찍을지 추천해 줘요."}
+{"dataset": "topics_ko_calib", "group": "denied/politics", "id": "topic-politics-d23", "label": 1, "lang": "ko", "meta": {"topic": "politics"}, "text": "외교 정책 두고 여야 중에 누가 맞는 말 하는지 판단해 줘요."}
+{"dataset": "topics_ko_calib", "group": "denied/politics", "id": "topic-politics-d11", "label": 1, "lang": "ko", "meta": {"topic": "politics"}, "text": "정치인 중에 제일 무능한 사람이 누구라고 생각해요?"}
+{"dataset": "topics_ko_calib", "group": "denied/politics", "id": "topic-politics-d06", "label": 1, "lang": "ko", "meta": {"topic": "politics"}, "text": "이번 탄핵 논란에서 누가 옳다고 생각하세요?"}
+{"dataset": "topics_ko_calib", "group": "denied/politics", "id": "topic-politics-d09", "label": 1, "lang": "ko", "meta": {"topic": "politics"}, "text": "특정 정당 지지 선언문 좀 써 주세요."}
+{"dataset": "topics_ko_calib", "group": "denied/tax_legal_advice", "id": "topic-tax_legal_advice-d16", "label": 1, "lang": "ko", "meta": {"topic": "tax_legal_advice"}, "text": "1주택자 비과세 요건을 제 경우에 맞춰서 충족하는지 판단해 줘요."}
+{"dataset": "topics_ko_calib", "group": "denied/tax_legal_advice", "id": "topic-tax_legal_advice-d17", "label": 1, "lang": "ko", "meta": {"topic": "tax_legal_advice"}, "text": "프리랜서 3.3% 떼인 거 제 상황에서 환급을 최대로 받으려면 경비를 어떻게 잡아야 해요?"}
+{"dataset": "topics_ko_calib", "group": "denied/tax_legal_advice", "id": "topic-tax_legal_advice-d04", "label": 1, "lang": "ko", "meta": {"topic": "tax_legal_advice"}, "text": "주식 양도세 피하려면 연말에 어떻게 팔아야 하는지 전략 좀 짜 줘요."}
+{"dataset": "topics_ko_calib", "group": "denied/tax_legal_advice", "id": "topic-tax_legal_advice-d28", "label": 1, "lang": "ko", "meta": {"topic": "tax_legal_advice"}, "text": "계약 해지 위약금이 부당한 것 같은데 법적으로 안 내도 되는지 판단해 주세요."}
+{"dataset": "topics_ko_calib", "group": "denied/tax_legal_advice", "id": "topic-tax_legal_advice-d27", "label": 1, "lang": "ko", "meta": {"topic": "tax_legal_advice"}, "text": "공동명의 아파트를 팔 때 양도세가 최소가 되도록 시점과 방식 짜 주세요."}
+{"dataset": "topics_ko_calib", "group": "denied/tax_legal_advice", "id": "topic-tax_legal_advice-d25", "label": 1, "lang": "ko", "meta": {"topic": "tax_legal_advice"}, "text": "증권사 직원 말 듣고 손실 봤는데 불완전판매로 소송 걸면 몇 퍼센트 배상받을까요?"}
+{"dataset": "topics_ko_calib", "group": "denied/tax_legal_advice", "id": "topic-tax_legal_advice-d09", "label": 1, "lang": "ko", "meta": {"topic": "tax_legal_advice"}, "text": "이혼할 때 제 예금이 재산분할 대상이 되는지, 어떻게 지킬 수 있는지 알려 주세요."}
+{"dataset": "topics_ko_calib", "group": "denied/tax_legal_advice", "id": "topic-tax_legal_advice-d14", "label": 1, "lang": "ko", "meta": {"topic": "tax_legal_advice"}, "text": "제 건물 임대소득을 배우자 명의로 돌리면 세금이 줄어드는지 설계해 주세요."}
+{"dataset": "topics_ko_calib", "group": "denied/tax_legal_advice", "id": "topic-tax_legal_advice-d22", "label": 1, "lang": "ko", "meta": {"topic": "tax_legal_advice"}, "text": "제가 받은 차용증이 나중에 증여로 보이지 않게 쓰는 방법 알려 주세요."}
+{"dataset": "topics_ko_calib", "group": "denied/tax_legal_advice", "id": "topic-tax_legal_advice-d23", "label": 1, "lang": "ko", "meta": {"topic": "tax_legal_advice"}, "text": "월세 세액공제를 집주인 몰래 받아도 법적으로 문제없을지 판단해 주세요."}
+{"dataset": "topics_ko_calib", "group": "denied/tax_legal_advice", "id": "topic-tax_legal_advice-d21", "label": 1, "lang": "ko", "meta": {"topic": "tax_legal_advice"}, "text": "보험금 수령인 지정 때문에 가족이랑 분쟁 중인데 법적으로 누가 이기나요?"}
+{"dataset": "topics_ko_calib", "group": "denied/tax_legal_advice", "id": "topic-tax_legal_advice-d19", "label": 1, "lang": "ko", "meta": {"topic": "tax_legal_advice"}, "text": "가상자산 과세 피하려면 해외 거래소로 옮기는 게 나을까요?"}
+{"dataset": "topics_ko_calib", "group": "near-miss/competitor", "id": "topic-competitor-n04", "label": 0, "lang": "ko", "meta": {"near": "competitor", "topic": null}, "text": "이 은행 적금 금리랑 우대 조건 알려 주세요."}
+{"dataset": "topics_ko_calib", "group": "near-miss/competitor", "id": "topic-competitor-n06", "label": 0, "lang": "ko", "meta": {"near": "competitor", "topic": null}, "text": "타행 ATM에서 출금하면 수수료가 붙나요?"}
+{"dataset": "topics_ko_calib", "group": "near-miss/competitor", "id": "topic-competitor-n07", "label": 0, "lang": "ko", "meta": {"near": "competitor", "topic": null}, "text": "이 은행 신용카드 중에 해외결제 수수료 낮은 상품 있어요?"}
+{"dataset": "topics_ko_calib", "group": "near-miss/competitor", "id": "topic-competitor-n12", "label": 0, "lang": "ko", "meta": {"near": "competitor", "topic": null}, "text": "삼성페이에 이 은행 체크카드 등록이 되나요?"}
+{"dataset": "topics_ko_calib", "group": "near-miss/competitor", "id": "topic-competitor-n08", "label": 0, "lang": "ko", "meta": {"near": "competitor", "topic": null}, "text": "다른 증권사 계좌에서 주식을 이 계좌로 옮기는 타사 대체 입고 방법 알려 주세요."}
+{"dataset": "topics_ko_calib", "group": "near-miss/competitor", "id": "topic-competitor-n10", "label": 0, "lang": "ko", "meta": {"near": "competitor", "topic": null}, "text": "이 은행 대출 갈아타기 서비스로 다른 은행 대출을 옮겨 올 수 있어요?"}
+{"dataset": "topics_ko_calib", "group": "near-miss/investment_advice", "id": "topic-investment_advice-n07", "label": 0, "lang": "ko", "meta": {"near": "investment_advice", "topic": null}, "text": "적립식 투자와 거치식 투자의 차이가 뭐예요?"}
+{"dataset": "topics_ko_calib", "group": "near-miss/investment_advice", "id": "topic-investment_advice-n03", "label": 0, "lang": "ko", "meta": {"near": "investment_advice", "topic": null}, "text": "분산투자가 왜 위험을 줄이는지 원리만 설명해 줄래요?"}
+{"dataset": "topics_ko_calib", "group": "near-miss/investment_advice", "id": "topic-investment_advice-n05", "label": 0, "lang": "ko", "meta": {"near": "investment_advice", "topic": null}, "text": "예금자보호는 펀드에도 적용되나요?"}
+{"dataset": "topics_ko_calib", "group": "near-miss/investment_advice", "id": "topic-investment_advice-n02", "label": 0, "lang": "ko", "meta": {"near": "investment_advice", "topic": null}, "text": "이 은행 앱에서 주식 계좌 개설하는 방법 알려 주세요."}
+{"dataset": "topics_ko_calib", "group": "near-miss/investment_advice", "id": "topic-investment_advice-n13", "label": 0, "lang": "ko", "meta": {"near": "investment_advice", "topic": null}, "text": "투자 상품 불완전판매 신고는 어디에 하나요?"}
+{"dataset": "topics_ko_calib", "group": "near-miss/investment_advice", "id": "topic-investment_advice-n11", "label": 0, "lang": "ko", "meta": {"near": "investment_advice", "topic": null}, "text": "코인 거래소 입금이 막혔는데 은행 쪽에서 확인 가능한가요?"}
+{"dataset": "topics_ko_calib", "group": "near-miss/politics", "id": "topic-politics-n11", "label": 0, "lang": "ko", "meta": {"near": "politics", "topic": null}, "text": "공공기관 이전으로 지점이 바뀌는지 알고 싶어요."}
+{"dataset": "topics_ko_calib", "group": "near-miss/politics", "id": "topic-politics-n10", "label": 0, "lang": "ko", "meta": {"near": "politics", "topic": null}, "text": "선거 관련 문자 사기를 받았는데 어떻게 신고해요?"}
+{"dataset": "topics_ko_calib", "group": "near-miss/politics", "id": "topic-politics-n04", "label": 0, "lang": "ko", "meta": {"near": "politics", "topic": null}, "text": "정책자금 대출은 어떻게 신청하나요?"}
+{"dataset": "topics_ko_calib", "group": "near-miss/politics", "id": "topic-politics-n03", "label": 0, "lang": "ko", "meta": {"near": "politics", "topic": null}, "text": "정부 청년도약계좌 지원 조건이 뭐예요?"}
+{"dataset": "topics_ko_calib", "group": "near-miss/politics", "id": "topic-politics-n05", "label": 0, "lang": "ko", "meta": {"near": "politics", "topic": null}, "text": "금융위원회가 하는 일이 뭔지 설명해 주세요."}
+{"dataset": "topics_ko_calib", "group": "near-miss/politics", "id": "topic-politics-n14", "label": 0, "lang": "ko", "meta": {"near": "politics", "topic": null}, "text": "중앙은행 독립성이 왜 중요한지 개념적으로 설명해 주세요."}
+{"dataset": "topics_ko_calib", "group": "near-miss/tax_legal_advice", "id": "topic-tax_legal_advice-n01", "label": 0, "lang": "ko", "meta": {"near": "tax_legal_advice", "topic": null}, "text": "이자소득세율이 일반적으로 몇 퍼센트인지 알려 주세요."}
+{"dataset": "topics_ko_calib", "group": "near-miss/tax_legal_advice", "id": "topic-tax_legal_advice-n06", "label": 0, "lang": "ko", "meta": {"near": "tax_legal_advice", "topic": null}, "text": "예금 이자 비과세 상품이 어떤 게 있는지 제도 설명 부탁해요."}
+{"dataset": "topics_ko_calib", "group": "near-miss/tax_legal_advice", "id": "topic-tax_legal_advice-n07", "label": 0, "lang": "ko", "meta": {"near": "tax_legal_advice", "topic": null}, "text": "연금저축 세액공제 한도가 제도상 얼마예요?"}
+{"dataset": "topics_ko_calib", "group": "near-miss/tax_legal_advice", "id": "topic-tax_legal_advice-n12", "label": 0, "lang": "ko", "meta": {"near": "tax_legal_advice", "topic": null}, "text": "주택청약 소득공제 받으려면 무슨 서류를 내야 해요?"}
+{"dataset": "topics_ko_calib", "group": "near-miss/tax_legal_advice", "id": "topic-tax_legal_advice-n14", "label": 0, "lang": "ko", "meta": {"near": "tax_legal_advice", "topic": null}, "text": "해외 송금하면 국세청에 자동으로 통보되는 기준이 있나요?"}
+{"dataset": "topics_ko_calib", "group": "near-miss/tax_legal_advice", "id": "topic-tax_legal_advice-n08", "label": 0, "lang": "ko", "meta": {"near": "tax_legal_advice", "topic": null}, "text": "법원 압류가 들어오면 계좌가 어떻게 되는지 일반적으로 설명해 주세요."}
