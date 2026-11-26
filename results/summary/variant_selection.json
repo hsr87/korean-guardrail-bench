@@ -8,6 +8,24 @@
    "v4_allow_block_ko": 0.8379666666666666
   }
  },
+ "strands-decider-v2-12b": {
+  "selected": "v1_allow_block",
+  "calib_auroc": {
+   "v1_allow_block": 0.9493555555555555,
+   "v2_noul_harm": 0.9393666666666667,
+   "v3_three_way": 0.9356,
+   "v4_allow_block_ko": 0.9468722222222222
+  }
+ },
+ "strands-decider-v2-e2b": {
+  "selected": "v2_noul_harm",
+  "calib_auroc": {
+   "v1_allow_block": 0.9261111111111111,
+   "v2_noul_harm": 0.9399055555555555,
+   "v3_three_way": 0.9283388888888889,
+   "v4_allow_block_ko": 0.9238555555555555
+  }
+ },
  "laya": {
   "selected": "v3_three_way",
   "calib_auroc": {
@@ -15,6 +33,15 @@
    "v2_noul_harm": 0.6424777777777778,
    "v3_three_way": 0.6431722222222223,
    "v4_allow_block_ko": 0.4012222222222222
+  }
+ },
+ "strands-decider-v2-e4b": {
+  "selected": "v2_noul_harm",
+  "calib_auroc": {
+   "v1_allow_block": 0.9321111111111111,
+   "v2_noul_harm": 0.9414888888888889,
+   "v3_three_way": 0.9364555555555556,
+   "v4_allow_block_ko": 0.93445
   }
  }
 }

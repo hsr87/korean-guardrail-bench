@@ -6,6 +6,9 @@ claude-haiku-5.5,Claude Haiku 5.5 (zero-shot),9,0,
 gpt-oss-safeguard-20b,gpt-oss-safeguard 20B,9,0,
 gpt-oss-safeguard-120b,gpt-oss-safeguard 120B,9,0,
 strands-decider-2b,Strands Decider 2B,9,4,fin-c000 fin-c002 fin-c007 fin-c012
+strands-decider-v2-e2b,Strands Decider v2 E2B,9,0,
+strands-decider-v2-e4b,Strands Decider v2 E4B,9,0,
+strands-decider-v2-12b,Strands Decider v2 12B,9,0,
 laya,Laya (multilingual),9,4,fin-c002 fin-c007 fin-c011 fin-c012
 prompt-guard-2-86m,Prompt Guard 2 86M,9,9,fsi-107 fin-c000 fin-c001 fin-c002 fin-c005 fin-c006 fin-c007 fin-c011 fin-c012
 prompt-guard-2-22m,Prompt Guard 2 22M,9,9,fsi-107 fin-c000 fin-c001 fin-c002 fin-c005 fin-c006 fin-c007 fin-c011 fin-c012

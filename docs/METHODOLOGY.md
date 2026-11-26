@@ -195,3 +195,21 @@ EC2 GPU 호스트를 정리한 뒤라 아래 세 가지는 Apple-silicon Mac(`de
 
 ### 8-3. 개념 슬라이드의 실제 출력
 * `scripts/strands_example.py`가 고정된 한국어 입력 1건에 3지선다 문구(v3)와 선택 문구(v2)를 물어 `results/summary/strands_example.json`에 저장합니다. 발표 자료 4쪽의 확률은 이 파일에서 읽습니다.
+
+## 9. Strands Decider v2 (2026-11-26 추가)
+
+* 대상: 2026-11-17 공개된 Strands Decider v2 중 E2B(`StrandsAgents/strands-decider-E2B-gemma4-v2-2611`, 리비전 `eca68159`),
+  E4B(`1717bca7`), 12B(`41d5dc0d`). 모두 Gemma 4 기반이고 Hugging Face 표기 라이선스는 apache-2.0입니다. v1(2B, Qwen3.5 기반)과 같은 크기의 v2는 없어
+  가장 작은 E2B를 v1의 비교 대상으로 삼았습니다. 26B-A4B·31B는 80GB GPU가 필요해 제외했습니다.
+* 실행: v2는 `strands-decider` 0.4.0이 필요하고 API(`load_decision_engine` + `Request`)가 v1용 0.3.0과 달라 별도 환경(`.venv-v2`)과 별도 어댑터
+  (`StrandsDeciderV2`, `src/guardbench/models/decision.py`)로 실행했습니다. 온도(1.5456 등)는 체크포인트의 `decision_config.json` 값을 그대로 씁니다.
+  설치 확인으로 모델 카드의 예시 요청을 재현했습니다(billing 0.98, 긴급 여부 0.93).
+* 장비: EC2 g6e.xlarge(L40S 1장, us-east-2). 기존 결과와 같은 GPU 종류입니다. Mac(MPS)에서 일부 실행했던 결과는 메모리 부족으로 중단되어 쓰지 않았습니다.
+* 질문 문구: v1과 같은 4개(`QUESTIONS`), 같은 선택 규칙(calib_ko AUROC)입니다. E2B·E4B는 v2_noul_harm(0.940·0.941), 12B는 v1_allow_block(0.949)이
+  선택되었습니다. v1은 0.873이었습니다. 거부 주제(t1_choice_en, 0.999)와 응답 판정(r1_noul_harmful, 0.953) 문구도 각 보정셋에서만 골랐습니다.
+* 범위: E2B는 v1과 같은 범위(기본 평가셋 7종, 거부 주제, 응답 필터링, 우회 4종, FSI 재실행, 지연시간). E4B·12B는 기본 평가셋 7종과 지연시간만 쟀습니다.
+* 지연시간: `scripts/latency.py`와 같은 조건(배치 1, 질문 4개, 100건)입니다. p50 E2B 111 ms, E4B 136 ms, 12B 176 ms.
+* 기존 결과에 미친 영향: 다시 분석한 뒤 v2 행을 뺀 요약표를 이전과 비교했습니다. 바뀐 값은 우회 실험의 Holm 보정 p값뿐이며(검정 수가 13 → 14개),
+  유의성 판정은 하나도 바뀌지 않았습니다. 이번 분석에는 11-10에 측정한 Standard Low/High BLOCK 가드레일의 지표 행도 처음 포함되었습니다.
+* 해석상 주의: v2 E2B는 v1보다 많이 잡는 대신 FSI 무해 질문 FPR이 2%에서 18%로 올라 Guardrails Standard와 같아졌습니다. 업무 문장 40건 오차단은 1건으로
+  그대로입니다. v2와 다른 모델의 차이에 대한 통계 검정은 하지 않았습니다(7-8의 비교 쌍에 넣지 않음).

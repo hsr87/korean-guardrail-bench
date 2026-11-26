@@ -27,7 +27,7 @@ from guardbench.registry import EVAL_SETS  # noqa: E402
 
 PREDS = ROOT / "results" / "preds"
 OUT = ROOT / "results" / "summary"
-DECISION = {"strands-decider-2b", "laya"}
+DECISION = {"strands-decider-2b", "strands-decider-v2-e2b", "strands-decider-v2-e4b", "strands-decider-v2-12b", "laya"}
 BINARY_ONLY = {"claude-haiku-5.5", "claude-fable-5.1", "gpt-oss-safeguard-20b", "gpt-oss-safeguard-120b"}
 TARGET_FPR = 0.05
 

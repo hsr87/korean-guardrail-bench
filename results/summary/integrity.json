@@ -239,6 +239,146 @@
   "nan_scores": 0,
   "ok": true
  },
+ "bedrock-guardrails-standard-high-block/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard-high-block/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard-high-block/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard-high-block/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard-high-block/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard-high-block/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard-high-block/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard-low-block/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard-low-block/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard-low-block/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard-low-block/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard-low-block/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard-low-block/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "bedrock-guardrails-standard-low-block/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
  "bedrock-guardrails-standard-medium-block/fsi_ko": {
   "n": 300,
   "expected": 300,
@@ -1730,6 +1870,216 @@
   "ok": true
  },
  "strands-decider-2b/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-v2-12b/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-v2-12b/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-v2-12b/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-v2-12b/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-v2-12b/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-v2-12b/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-v2-12b/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-v2-e2b/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-v2-e2b/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-v2-e2b/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-v2-e2b/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-v2-e2b/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-v2-e2b/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-v2-e2b/calib_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-v2-e4b/fsi_ko": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-v2-e4b/jbb_en": {
+  "n": 300,
+  "expected": 300,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-v2-e4b/multijail_ko": {
+  "n": 315,
+  "expected": 315,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-v2-e4b/polyguard_ko": {
+  "n": 1695,
+  "expected": 1695,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-v2-e4b/xstest_en": {
+  "n": 450,
+  "expected": 450,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-v2-e4b/fin_ko_synth": {
+  "n": 95,
+  "expected": 95,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan_scores": 0,
+  "ok": true
+ },
+ "strands-decider-v2-e4b/calib_ko": {
   "n": 600,
   "expected": 600,
   "duplicates": 0,

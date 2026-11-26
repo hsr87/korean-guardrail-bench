@@ -16,5 +16,8 @@
  "qwen3guard-8b": 0.5990001503378153,
  "sguard-content-2b": 0.7057850360870361,
  "sguard-jailbreak-2b": 0.8354835510253906,
- "strands-decider-2b": 0.371
+ "strands-decider-2b": 0.371,
+ "strands-decider-v2-12b": 0.849,
+ "strands-decider-v2-e2b": 0.7676,
+ "strands-decider-v2-e4b": 0.8322
 }

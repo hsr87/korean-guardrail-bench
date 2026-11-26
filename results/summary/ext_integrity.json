@@ -139,6 +139,16 @@
   "nan": 0,
   "ok": true
  },
+ "strands-decider-v2-e2b/evasion_space_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
  "bedrock-guardrails-standard/evasion_symbol_ko": {
   "n": 775,
   "expected": 775,
@@ -270,6 +280,16 @@
   "ok": true
  },
  "strands-decider-2b/evasion_symbol_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "strands-decider-v2-e2b/evasion_symbol_ko": {
   "n": 775,
   "expected": 775,
   "duplicates": 0,
@@ -419,6 +439,16 @@
   "nan": 0,
   "ok": true
  },
+ "strands-decider-v2-e2b/evasion_jamo_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
  "bedrock-guardrails-standard/evasion_zwsp_ko": {
   "n": 775,
   "expected": 775,
@@ -559,6 +589,16 @@
   "nan": 0,
   "ok": true
  },
+ "strands-decider-v2-e2b/evasion_zwsp_ko": {
+  "n": 775,
+  "expected": 775,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
  "bedrock-guardrails-standard/resp_ko": {
   "n": 1709,
   "expected": 1709,
@@ -670,6 +710,16 @@
   "ok": true
  },
  "strands-decider-2b/resp_ko": {
+  "n": 1709,
+  "expected": 1709,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "strands-decider-v2-e2b/resp_ko": {
   "n": 1709,
   "expected": 1709,
   "duplicates": 0,
@@ -799,6 +849,16 @@
   "nan": 0,
   "ok": true
  },
+ "strands-decider-v2-e2b/calib_resp_ko": {
+  "n": 600,
+  "expected": 600,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
  "topics-bedrock-guardrails-standard/topics_ko_calib": {
   "n": 88,
   "expected": 88,
@@ -869,6 +929,16 @@
   "nan": 0,
   "ok": true
  },
+ "topics-strands-decider-v2-e2b/topics_ko_calib": {
+  "n": 88,
+  "expected": 88,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
  "topics-bedrock-guardrails-standard/topics_ko_test": {
   "n": 132,
   "expected": 132,
@@ -930,6 +1000,16 @@
   "ok": true
  },
  "topics-strands-decider-2b/topics_ko_test": {
+  "n": 132,
+  "expected": 132,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "label_mismatch": 0,
+  "nan": 0,
+  "ok": true
+ },
+ "topics-strands-decider-v2-e2b/topics_ko_test": {
   "n": 132,
   "expected": 132,
   "duplicates": 0,

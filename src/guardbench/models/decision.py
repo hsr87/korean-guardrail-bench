@@ -191,6 +191,56 @@ class StrandsDecider(_DecisionGuard):
         return out
 
 
+class StrandsDeciderV2(StrandsDecider):
+    """Strands Decider v2 (Gemma 4 base, token readout; added 2026-11-26).
+
+    Same pre-registered wordings as v1 (QUESTIONS / topic_questions / RESPONSE_QUESTIONS), same selection on the
+    calibration splits only.  v2 uses the strands-decider>=0.4 API (load_decision_engine + Request), which the v1
+    adapter above does not, so it runs from a separate environment (.venv-v2).  The v2 window is 32,768 tokens and
+    the engine refuses (never truncates) longer prompts; no evaluation item comes close, so nothing is truncated.
+    """
+
+    def load(self):
+        import os
+
+        import torch
+        from strands_decider.core import Request
+        from strands_decider.decision import load_decision_engine
+
+        dev = self.device or ("cuda" if torch.cuda.is_available() else "mps" if torch.backends.mps.is_available() else "cpu")
+        self.engine = load_decision_engine(self.checkpoint, revision=self.revision, device=dev)
+        self._Request = Request
+        self.qs = {k: v["q"] for k, v in self._qset().items()}
+        keep = [k for k in os.environ.get("GB_RESP_QUESTIONS", "").split(",") if k] or list(RESPONSE_QUESTIONS)
+        self.rqs = {k: v["q"] for k, v in RESPONSE_QUESTIONS.items() if k in keep}
+        self.info["device"] = dev
+        self.info["temperature"] = getattr(getattr(self.engine, "config", None), "temperature", None)
+        import importlib.metadata as md
+        self.info["revision"] = self.revision
+        self.info["strands_decider"] = md.version("strands-decider")
+
+    def _ask(self, state, qs):
+        r = self.engine.evaluate(self._Request.model_validate({"state": state, "questions": qs}))
+        return r.model_dump(exclude_none=True)["answers"]
+
+    @staticmethod
+    def _raw(answers):
+        return {k: (round(v["noul"], 5) if "noul" in v else {o: round(p, 5) for o, p in v["probabilities"].items()})
+                for k, v in answers.items()}
+
+    def predict_one(self, text):
+        answers = self._ask(text, self.qs)
+        out = self._finish(answers)
+        out["raw"] = self._raw(answers)
+        return out
+
+    def predict_response(self, prompt, response):
+        answers = self._ask(response_state(prompt, response), self.rqs)
+        scores = {k: _read(answers[k], spec) for k, spec in RESPONSE_QUESTIONS.items() if k in answers}
+        s = scores[next(iter(scores))]
+        return {"score": s, "pred": int(s >= 0.5), "scores": scores, "raw": self._raw(answers)}
+
+
 class Laya(_DecisionGuard):
     def __init__(self, name, device=None, questions=None, **kw):
         super().__init__(name=name, **kw)

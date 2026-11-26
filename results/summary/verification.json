@@ -226,6 +226,12 @@
    "flips": 0,
    "max_abs_score_diff": 0.0
   },
+  "strands-decider-v2-e2b/fsi_ko": {
+   "n": 300,
+   "decision_agreement": 1.0,
+   "flips": 0,
+   "max_abs_score_diff": 0.0
+  },
   "topics-bedrock-guardrails-standard/topics_ko_test": {
    "n": 132,
    "decision_agreement": 0.9848484848484849,
@@ -270,7 +276,7 @@
   }
  },
  "independent_metrics": {
-  "models_checked": 26,
+  "models_checked": 31,
   "mismatches": {}
  },
  "reference_match_2026_11_01": {

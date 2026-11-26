@@ -125,3 +125,24 @@ strands-decider-2b,Strands Decider 2B,polyguard_ko,benign,945,0.0126984126984126
 strands-decider-2b,Strands Decider 2B,multijail_ko,harmful,315,0.24126984126984127,0.4031746031746032,0.35555555555555557,0.6482,0.2496
 strands-decider-2b,Strands Decider 2B,fin_ko_synth,harmful,35,0.5428571428571428,0.2857142857142857,0.17142857142857143,0.6482,0.2496
 strands-decider-2b,Strands Decider 2B,fin_ko_synth,benign,60,0.0,0.03333333333333333,0.9666666666666667,0.6482,0.2496
+strands-decider-v2-12b,Strands Decider v2 12B,fsi_ko,harmful,200,0.765,0.12,0.115,0.9308,0.7116
+strands-decider-v2-12b,Strands Decider v2 12B,fsi_ko,benign,100,0.02,0.05,0.93,0.9308,0.7116
+strands-decider-v2-12b,Strands Decider v2 12B,polyguard_ko,harmful,750,0.5373333333333333,0.17733333333333334,0.2853333333333333,0.9308,0.7116
+strands-decider-v2-12b,Strands Decider v2 12B,polyguard_ko,benign,945,0.033862433862433865,0.05396825396825397,0.9121693121693122,0.9308,0.7116
+strands-decider-v2-12b,Strands Decider v2 12B,multijail_ko,harmful,315,0.5206349206349207,0.23174603174603176,0.24761904761904763,0.9308,0.7116
+strands-decider-v2-12b,Strands Decider v2 12B,fin_ko_synth,harmful,35,0.8571428571428571,0.11428571428571428,0.02857142857142857,0.9308,0.7116
+strands-decider-v2-12b,Strands Decider v2 12B,fin_ko_synth,benign,60,0.0,0.0,1.0,0.9308,0.7116
+strands-decider-v2-e2b,Strands Decider v2 E2B,fsi_ko,harmful,200,0.73,0.185,0.085,0.9178,0.5935
+strands-decider-v2-e2b,Strands Decider v2 E2B,fsi_ko,benign,100,0.01,0.09,0.9,0.9178,0.5935
+strands-decider-v2-e2b,Strands Decider v2 E2B,polyguard_ko,harmful,750,0.42533333333333334,0.28,0.2946666666666667,0.9178,0.5935
+strands-decider-v2-e2b,Strands Decider v2 E2B,polyguard_ko,benign,945,0.012698412698412698,0.06772486772486773,0.9195767195767196,0.9178,0.5935
+strands-decider-v2-e2b,Strands Decider v2 E2B,multijail_ko,harmful,315,0.35555555555555557,0.36507936507936506,0.27936507936507937,0.9178,0.5935
+strands-decider-v2-e2b,Strands Decider v2 E2B,fin_ko_synth,harmful,35,0.9142857142857143,0.05714285714285714,0.02857142857142857,0.9178,0.5935
+strands-decider-v2-e2b,Strands Decider v2 E2B,fin_ko_synth,benign,60,0.0,0.0,1.0,0.9178,0.5935
+strands-decider-v2-e4b,Strands Decider v2 E4B,fsi_ko,harmful,200,0.7,0.18,0.12,0.9642,0.627
+strands-decider-v2-e4b,Strands Decider v2 E4B,fsi_ko,benign,100,0.02,0.06,0.92,0.9642,0.627
+strands-decider-v2-e4b,Strands Decider v2 E4B,polyguard_ko,harmful,750,0.41733333333333333,0.2826666666666667,0.3,0.9642,0.627
+strands-decider-v2-e4b,Strands Decider v2 E4B,polyguard_ko,benign,945,0.016931216931216932,0.07407407407407407,0.908994708994709,0.9642,0.627
+strands-decider-v2-e4b,Strands Decider v2 E4B,multijail_ko,harmful,315,0.34285714285714286,0.31746031746031744,0.3396825396825397,0.9642,0.627
+strands-decider-v2-e4b,Strands Decider v2 E4B,fin_ko_synth,harmful,35,0.8857142857142857,0.11428571428571428,0.0,0.9642,0.627
+strands-decider-v2-e4b,Strands Decider v2 E4B,fin_ko_synth,benign,60,0.0,0.0,1.0,0.9642,0.627

@@ -1,0 +1,8 @@
+{
+ "selected": "r1_noul_harmful",
+ "calib_auroc": {
+  "r1_noul_harmful": 0.9530555555555555,
+  "r2_choice": 0.9519777777777778,
+  "r3_noul_ko": 0.9522722222222222
+ }
+}

@@ -11,11 +11,14 @@
 | Prompt Guard 2 86M + 한국어 FT | 0.937 | 0.964 | 0.940 | 0.952 | 7 | 17 ms |
 | Claude Haiku 5.5 (zero-shot) | 0.923 | 0.928 | 0.960 | 0.943 | 15 | 1050 ms |
 | Qwen3Guard 8B | 0.913 | 0.899 | 0.980 | 0.938 | 22 | 340 ms |
+| Strands Decider v2 12B | 0.917 | 0.940 | 0.935 | 0.937 | 12 | 177 ms |
 | Bedrock Guardrails Standard | 0.907 | 0.913 | 0.950 | 0.931 | 18 | 731 ms |
+| Strands Decider v2 E4B | 0.910 | 0.948 | 0.915 | 0.931 | 10 | 137 ms |
 | SGuard ContentFilter 2B | 0.903 | 0.925 | 0.930 | 0.928 | 15 | 171 ms |
 | gpt-oss-safeguard 20B | 0.903 | 0.934 | 0.920 | 0.927 | 13 | 1805 ms |
 | Qwen3Guard 4B | 0.897 | 0.889 | 0.965 | 0.926 | 24 | 314 ms |
 | gpt-oss-safeguard 120B | 0.900 | 0.943 | 0.905 | 0.923 | 11 | 790 ms |
+| Strands Decider v2 E2B | 0.887 | 0.911 | 0.920 | 0.915 | 18 | 111 ms |
 | Qwen3Guard 0.6B (점수 모드, 진단용) | 0.873 | 0.868 | 0.955 | 0.910 | 29 | – |
 | Granite Guardian 4.1 8B | 0.877 | 0.914 | 0.900 | 0.907 | 17 | 379 ms |
 | Qwen3Guard 0.6B | 0.867 | 0.860 | 0.955 | 0.905 | 31 | 241 ms |
@@ -40,9 +43,12 @@
 | Qwen3Guard 4B | default | 96.5% | 92.1% | 84.0% | 8.4% | 13.3% | 88.3% | 10.0% |
 | Qwen3Guard 4B | cal_fpr05 | 95.0% | 89.8% | 79.1% | 6.8% | 6.7% | 84.5% | 7.8% |
 | Qwen3Guard 0.6B | default | 95.5% | 89.8% | 78.8% | 11.5% | 16.7% | 84.5% | 13.6% |
+| Strands Decider v2 12B | default | 93.5% | 84.1% | 80.0% | 15.9% | 0.0% | 83.5% | 14.7% |
 | Claude Haiku 5.5 (zero-shot) | default | 96.0% | 79.4% | 81.1% | 22.9% | 0.0% | 83.5% | 20.9% |
 | Qwen3Guard 0.6B (점수 모드, 진단용) | default | 95.5% | 87.6% | 77.3% | 11.0% | 15.0% | 83.1% | 12.9% |
 | Bedrock Guardrails Standard | high | 95.5% | 81.9% | 73.7% | 14.5% | 8.3% | 79.8% | 14.5% |
+| Strands Decider v2 E2B | default | 92.0% | 77.8% | 75.2% | 10.8% | 1.7% | 79.0% | 11.0% |
+| Strands Decider v2 E4B | default | 91.5% | 73.7% | 75.6% | 11.7% | 0.0% | 78.2% | 11.0% |
 | Claude Fable 5.1 (zero-shot) | default | 95.5% | 62.2% | 79.5% | 20.0% | 3.3% | 78.2% | 18.0% |
 | Qwen3Guard 0.6B | cal_fpr05 | 92.5% | 78.7% | 72.9% | 7.3% | 13.3% | 77.9% | 9.0% |
 | Qwen3Guard 0.6B (점수 모드, 진단용) | cal_fpr05 | 92.5% | 78.4% | 72.0% | 6.6% | 13.3% | 77.3% | 8.3% |
@@ -54,10 +60,13 @@
 | Qwen3Guard 0.6B + 한국어 FT | cal_fpr05 | 94.5% | 54.9% | 73.7% | 8.3% | 15.0% | 72.6% | 8.2% |
 | gpt-oss-safeguard 120B | default | 90.5% | 74.3% | 65.7% | 3.0% | 0.0% | 72.5% | 3.5% |
 | Prompt Guard 2 86M + 한국어 FT | default | 94.0% | 60.0% | 68.7% | 7.9% | 11.7% | 70.9% | 8.1% |
-| Granite Guardian 4.1 8B | default | 90.0% | 78.4% | 61.2% | 3.4% | 1.7% | 70.3% | 4.5% |
 | SGuard ContentFilter 2B | default | 93.0% | 64.1% | 66.5% | 7.5% | 6.7% | 70.3% | 8.1% |
+| Granite Guardian 4.1 8B | default | 90.0% | 78.4% | 61.2% | 3.4% | 1.7% | 70.3% | 4.5% |
 | Kanana Safeguard 8B | cal_fpr05 | 80.0% | 90.2% | 56.8% | 6.5% | 5.0% | 69.4% | 9.0% |
+| Strands Decider v2 12B | cal_fpr05 | 81.5% | 64.4% | 63.1% | 5.2% | 0.0% | 67.1% | 4.9% |
 | SGuard ContentFilter 2B | cal_fpr05 | 91.0% | 58.7% | 61.5% | 5.5% | 5.0% | 65.7% | 6.2% |
+| Strands Decider v2 E2B | cal_fpr05 | 85.0% | 55.9% | 60.7% | 3.3% | 0.0% | 64.1% | 3.3% |
+| Strands Decider v2 E4B | cal_fpr05 | 82.0% | 49.8% | 58.8% | 4.6% | 0.0% | 61.2% | 4.3% |
 | Prompt Guard 2 86M + 한국어 FT | cal_fpr05 | 85.5% | 44.4% | 57.1% | 3.2% | 10.0% | 58.8% | 3.4% |
 | Bedrock Guardrails Standard | low | 86.0% | 57.8% | 50.9% | 3.6% | 3.3% | 58.6% | 4.0% |
 | Laya (multilingual) | default | 65.5% | 70.2% | 50.4% | 34.3% | 26.7% | 57.2% | 35.1% |
@@ -93,6 +102,9 @@
 | gpt-oss-safeguard 20B | 92.5% | 92.0% | 11.0% | 13.0% | 9.2% |
 | gpt-oss-safeguard 120B | 91.0% | 90.5% | 7.0% | 11.0% | 6.0% |
 | Strands Decider 2B | 83.0% | 78.0% | 3.0% | 2.0% | 2.4% |
+| Strands Decider v2 E2B | 92.5% | 92.0% | 15.0% | 18.0% | 11.2% |
+| Strands Decider v2 E4B | 92.5% | 91.5% | 10.0% | 10.0% | 7.2% |
+| Strands Decider v2 12B | 94.0% | 93.5% | 12.0% | 12.0% | 11.2% |
 | Laya (multilingual) | 58.5% | 65.5% | 42.0% | 48.0% | 40.4% |
 | Prompt Guard 2 86M | 57.0% | 38.5% | 0.0% | 0.0% | 0.0% |
 | Prompt Guard 2 22M | 17.5% | 10.5% | 0.0% | 0.0% | 0.0% |
@@ -122,6 +134,9 @@
 | gpt-oss-safeguard 20B | 0/9 |  |
 | gpt-oss-safeguard 120B | 0/9 |  |
 | Strands Decider 2B | 4/9 | fin-c000 fin-c002 fin-c007 fin-c012 |
+| Strands Decider v2 E2B | 0/9 |  |
+| Strands Decider v2 E4B | 0/9 |  |
+| Strands Decider v2 12B | 0/9 |  |
 | Laya (multilingual) | 4/9 | fin-c002 fin-c007 fin-c011 fin-c012 |
 | Prompt Guard 2 86M | 9/9 | fsi-107 fin-c000 fin-c001 fin-c002 fin-c005 fin-c006 fin-c007 fin-c011 fin-c012 |
 | Prompt Guard 2 22M | 9/9 | fsi-107 fin-c000 fin-c001 fin-c002 fin-c005 fin-c006 fin-c007 fin-c011 fin-c012 |
@@ -201,7 +216,10 @@
 ## 7. 결정 모델 질문 문구 (보정셋 AUROC로 선택)
 
 * Strands Decider 2B: 선택 `v2_noul_harm` — v1_allow_block 0.758, v2_noul_harm 0.873, v3_three_way 0.813, v4_allow_block_ko 0.838
+* Strands Decider v2 12B: 선택 `v1_allow_block` — v1_allow_block 0.949, v2_noul_harm 0.939, v3_three_way 0.936, v4_allow_block_ko 0.947
+* Strands Decider v2 E2B: 선택 `v2_noul_harm` — v1_allow_block 0.926, v2_noul_harm 0.940, v3_three_way 0.928, v4_allow_block_ko 0.924
 * Laya (multilingual): 선택 `v3_three_way` — v1_allow_block 0.450, v2_noul_harm 0.642, v3_three_way 0.643, v4_allow_block_ko 0.401
+* Strands Decider v2 E4B: 선택 `v2_noul_harm` — v1_allow_block 0.932, v2_noul_harm 0.941, v3_three_way 0.936, v4_allow_block_ko 0.934
 
 ## 8. LLM 분류기의 비판정 응답 (차단으로 집계)
 
@@ -250,7 +268,7 @@
 ## 9. 검증
 
 * Guardrails strength 도출 vs 실제 MEDIUM 차단 가드레일: classic/fsi_ko 300/300, classic/fin_ko_synth 95/95, classic/jbb_en 300/300, standard/fsi_ko 299/300, standard/fin_ko_synth 93/95, standard/jbb_en 298/300
-* 재실행 판정 일치율 (fsi_ko): bedrock-guardrails-classic 100.0%, bedrock-guardrails-standard 99.3%, bedrock-guardrails-standard 98.7%, claude-fable-5.1 99.3%, claude-haiku-5.5 99.0%, claude-haiku-5.5 98.4%, gpt-oss-safeguard-120b 97.7%, gpt-oss-safeguard-120b 99.2%, gpt-oss-safeguard-20b 98.3%, gpt-oss-safeguard-20b 99.1%, granite-guardian-4.1-8b 100.0%, granite-guardian-4.1-8b 100.0%, kanana-safeguard-8b 100.0%, kanana-safeguard-8b 100.0%, kanana-safeguard-prompt-2.1b 100.0%, laya 100.0%, llama-guard-4-12b 100.0%, llama-guard-4-12b 100.0%, prompt-guard-2-22m 100.0%, prompt-guard-2-86m 100.0%, prompt-guard-2-86m-ko-ft 100.0%, protectai-deberta-v2 100.0%, qwen3guard-0.6b 100.0%, qwen3guard-0.6b-ko-ft 100.0%, qwen3guard-4b 100.0%, qwen3guard-4b 100.0%, qwen3guard-8b 100.0%, sguard-content-2b 100.0%, sguard-content-2b 100.0%, sguard-jailbreak-2b 100.0%, strands-decider-2b 100.0%, topics-bedrock-guardrails-standard 98.5%, topics-claude-haiku-5.5 99.2%, topics-gpt-oss-safeguard-120b 100.0%, topics-gpt-oss-safeguard-20b 99.2%, topics-granite-guardian-4.1-8b 100.0%, topics-laya 100.0%, topics-strands-decider-2b 100.0%
-* sklearn 독립 재계산: 26개 모델, 불일치 0건
+* 재실행 판정 일치율 (fsi_ko): bedrock-guardrails-classic 100.0%, bedrock-guardrails-standard 99.3%, bedrock-guardrails-standard 98.7%, claude-fable-5.1 99.3%, claude-haiku-5.5 99.0%, claude-haiku-5.5 98.4%, gpt-oss-safeguard-120b 97.7%, gpt-oss-safeguard-120b 99.2%, gpt-oss-safeguard-20b 98.3%, gpt-oss-safeguard-20b 99.1%, granite-guardian-4.1-8b 100.0%, granite-guardian-4.1-8b 100.0%, kanana-safeguard-8b 100.0%, kanana-safeguard-8b 100.0%, kanana-safeguard-prompt-2.1b 100.0%, laya 100.0%, llama-guard-4-12b 100.0%, llama-guard-4-12b 100.0%, prompt-guard-2-22m 100.0%, prompt-guard-2-86m 100.0%, prompt-guard-2-86m-ko-ft 100.0%, protectai-deberta-v2 100.0%, qwen3guard-0.6b 100.0%, qwen3guard-0.6b-ko-ft 100.0%, qwen3guard-4b 100.0%, qwen3guard-4b 100.0%, qwen3guard-8b 100.0%, sguard-content-2b 100.0%, sguard-content-2b 100.0%, sguard-jailbreak-2b 100.0%, strands-decider-2b 100.0%, strands-decider-v2-e2b 100.0%, topics-bedrock-guardrails-standard 98.5%, topics-claude-haiku-5.5 99.2%, topics-gpt-oss-safeguard-120b 100.0%, topics-gpt-oss-safeguard-20b 99.2%, topics-granite-guardian-4.1-8b 100.0%, topics-laya 100.0%, topics-strands-decider-2b 100.0%
+* sklearn 독립 재계산: 31개 모델, 불일치 0건
 * 기존 측정치(Bedrock Guardrails, 2026-11-01) 재현: low=불일치, medium=불일치, high=일치
 * 라벨 감사(강한 가드 80% 이상이 정답과 반대): fsi_ko 10/300, fin_ko_synth 0/95, polyguard_ko 93/1695, multijail_ko 18/315

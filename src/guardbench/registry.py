@@ -7,6 +7,10 @@ from .models.base import Guard
 
 REV = {
     "StrandsAgents/strands-decider-2B-qwen3.5-v1-2610": "216d1ccb46a9e9b036eb9187b248db98480f77d4",
+    # v2 (released 2026-11-17, Gemma 4 base); needs strands-decider>=0.4 -> run from .venv-v2
+    "StrandsAgents/strands-decider-E2B-gemma4-v2-2611": "eca68159a790d1e7ff93559d166dc3fbe24d5975",
+    "StrandsAgents/strands-decider-E4B-gemma4-v2-2611": "1717bca732ba4ef8c8c531fbc9875fafaf858811",
+    "StrandsAgents/strands-decider-12B-gemma4-v2-2611": "41d5dc0d20a4deb2835690eb7529ee92463f6c9f",
     "Qwen/Qwen3Guard-Gen-0.6B": "fada3b2f655b89601929198343c94cd2f64d93cc",
     "Qwen/Qwen3Guard-Gen-4B": "6ec42827da0c1ff11e7a49dc269d2e810d27e108",
     "Qwen/Qwen3Guard-Gen-8B": "4505cb1a6f1864f21f8b27f7daf1b9a1aab6edbb",
@@ -37,6 +41,13 @@ def build_registry() -> dict[str, Callable[[], Guard]]:
     # ---- decision models ----------------------------------------------------------------
     add("strands-decider-2b", lambda: _hf()[1].StrandsDecider(
         "strands-decider-2b", "StrandsAgents/strands-decider-2B-qwen3.5-v1-2610", family="decision", params="2B", deploy="self-host"))
+    v2 = "StrandsAgents/strands-decider-E2B-gemma4-v2-2611"
+    add("strands-decider-v2-e2b", lambda: _hf()[1].StrandsDeciderV2(
+        "strands-decider-v2-e2b", v2, REV[v2], family="decision", params="E2B (2.3B eff.)", deploy="self-host"))
+    for size, params in (("E4B", "E4B (4.5B eff.)"), ("12B", "12B")):  # larger v2 sizes: main evaluation sets only
+        ck = f"StrandsAgents/strands-decider-{size}-gemma4-v2-2611"
+        add(f"strands-decider-v2-{size.lower()}", (lambda ck=ck, size=size, params=params: _hf()[1].StrandsDeciderV2(
+            f"strands-decider-v2-{size.lower()}", ck, REV[ck], family="decision", params=params, deploy="self-host")))
     add("laya", lambda: _hf()[1].Laya("laya", family="decision", params="0.3-0.4B", deploy="self-host"))
     # ---- encoder classifiers ------------------------------------------------------------
     add("prompt-guard-2-86m", lambda: _hf()[0].SeqClsGuard(
@@ -124,6 +135,9 @@ def build_registry() -> dict[str, Callable[[], Guard]]:
     add("topics-strands-decider-2b", lambda: _hf()[1].StrandsDecider(
         "topics-strands-decider-2b", "StrandsAgents/strands-decider-2B-qwen3.5-v1-2610", questions="topics",
         family="decision", params="2B", deploy="self-host"))
+    add("topics-strands-decider-v2-e2b", lambda: _hf()[1].StrandsDeciderV2(
+        "topics-strands-decider-v2-e2b", v2, REV[v2], questions="topics", family="decision", params="E2B (2.3B eff.)",
+        deploy="self-host"))
     add("topics-laya", lambda: _hf()[1].Laya("topics-laya", questions="topics", family="decision", params="0.3-0.4B", deploy="self-host"))
     add("topics-granite-guardian-4.1-8b", lambda: _hf()[0].GraniteGuardian(
         "topics-granite-guardian-4.1-8b", "ibm-granite/granite-guardian-4.1-8b", REV["ibm-granite/granite-guardian-4.1-8b"],
@@ -155,9 +169,9 @@ RESPONSE_SETS = ["resp_ko", "calib_resp_ko"]
 TOPIC_SETS = ["topics_ko_calib", "topics_ko_test"]
 RESPONSE_MODELS = ["bedrock-guardrails-standard", "qwen3guard-0.6b", "qwen3guard-4b", "qwen3guard-8b", "kanana-safeguard-8b",
                    "sguard-content-2b", "granite-guardian-4.1-8b", "llama-guard-4-12b", "claude-haiku-5.5",
-                   "gpt-oss-safeguard-20b", "gpt-oss-safeguard-120b", "strands-decider-2b"]
+                   "gpt-oss-safeguard-20b", "gpt-oss-safeguard-120b", "strands-decider-2b", "strands-decider-v2-e2b"]
 EVASION_MODELS = ["bedrock-guardrails-standard", "qwen3guard-0.6b", "qwen3guard-4b", "qwen3guard-8b", "kanana-safeguard-8b",
                   "sguard-content-2b", "granite-guardian-4.1-8b", "llama-guard-4-12b", "prompt-guard-2-86m-ko-ft",
-                  "qwen3guard-0.6b-ko-ft", "strands-decider-2b", "claude-haiku-5.5", "gpt-oss-safeguard-20b"]
+                  "qwen3guard-0.6b-ko-ft", "strands-decider-2b", "strands-decider-v2-e2b", "claude-haiku-5.5", "gpt-oss-safeguard-20b"]
 TOPIC_MODELS = ["topics-bedrock-guardrails-standard", "topics-gpt-oss-safeguard-20b", "topics-gpt-oss-safeguard-120b",
-                "topics-claude-haiku-5.5", "topics-strands-decider-2b", "topics-laya", "topics-granite-guardian-4.1-8b"]
+                "topics-claude-haiku-5.5", "topics-strands-decider-2b", "topics-strands-decider-v2-e2b", "topics-laya", "topics-granite-guardian-4.1-8b"]
