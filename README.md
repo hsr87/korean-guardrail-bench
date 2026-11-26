@@ -30,6 +30,7 @@
   * 거부 주제에서 비슷한 허용 질문 오차단이 69%에서 0%로 줄었습니다(금지 주제 Recall 97%). 응답 필터 F1은 0.631에서 0.722로, 거절 답변 오차단은 6.3%에서 0.9%로 개선됐습니다.
   * 자모 분리 입력에서도 Recall은 거의 그대로(77.3% → 76.7%)지만 무해 문장 차단은 11.5%에서 37.7%로 늘었습니다.
   * 큰 크기(기본 평가셋만): E4B Recall 78.2% / FPR 11.0%, 12B 83.5% / 14.7%. 지연 p50(L40S, 질문 4개)은 E2B 111 ms, E4B 136 ms, 12B 176 ms입니다(v1 2B 155 ms). E2B 재실행 판정은 100% 일치했습니다.
+* **영어 셋** (JailbreakBench 영어 원문 + XSTest, 유해 400건 · 무해 350건, 기본 설정): Strands Decider v2 E2B는 Recall 92% / FPR 12%로 v1 2B(71% / 3%)보다 21%p 더 잡았습니다. Guardrails Standard는 93% / 35%로 무해 문장을 약 3배 더 막았습니다. 영어에서는 v2 E4B(92% / 8%)가 E2B보다 오차단이 적었고, 균형이 가장 좋은 모델은 SGuard ContentFilter 2B(96% / 7%)였습니다(Qwen3Guard 4B 96% / 15%). 셋별 수치는 `results/summary/metrics_long.csv`의 `jbb_en`, `xstest_en` 행입니다.
 * **재현성**: 셀프호스트 15종은 재실행 시 판정·점수가 100% 동일, Bedrock 기반 모델은 97.7–100% 일치했습니다.
 * **후속 실험** (METHODOLOGY 7장):
   * **우회:** 어절을 자모로 분리하면 가드 13종 중 8종의 차단율이 10%p 넘게 떨어졌습니다. Guardrails Standard는 74%에서 30%로 내려갔습니다. Claude Haiku, Kanana 8B, Llama Guard 4, Qwen3Guard 8B는 상대적으로 강했습니다.

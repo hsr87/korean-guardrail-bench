@@ -53,6 +53,7 @@ Recall = share of harmful inputs blocked, FPR = share of benign inputs blocked.
   * Jamo-split input barely changes its recall (77.3% → 76.7%), but benign blocking rises from 11.5% to 37.7%.
   * Larger sizes (main evaluation sets only): E4B recall 78.2% / FPR 11.0%, 12B 83.5% / 14.7%. p50 latency
     (L40S, four questions per call): E2B 111 ms, E4B 136 ms, 12B 176 ms (v1 2B: 155 ms). E2B reruns agreed 100%.
+* **English sets** (JailbreakBench English originals + XSTest, 400 harmful / 350 benign, default settings): Strands Decider v2 E2B reached recall 92% / FPR 12%, 21 points more recall than v1 2B (71% / 3%). Bedrock Guardrails Standard reached 93% / 35%, blocking about three times as many benign prompts. In English, v2 E4B (92% / 8%) had fewer false blocks than E2B, and the best balance came from SGuard ContentFilter 2B (96% / 7%; Qwen3Guard 4B 96% / 15%). Per-set numbers are the `jbb_en` and `xstest_en` rows of `results/summary/metrics_long.csv`.
 * **Reproducibility:** the 15 self-hosted models gave 100% identical decisions and scores on rerun; Bedrock-based
   models agreed on 97.7–100%.
 * **Follow-up experiments** (METHODOLOGY chapter 7):
