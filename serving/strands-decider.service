@@ -1,0 +1,26 @@
+# systemd unit: Strands Decider v2 E2B as a private HTTP service (see serving/README.md).
+# Install: sudo cp serving/strands-decider.service /etc/systemd/system/ && sudo systemctl daemon-reload
+#          sudo systemctl enable --now strands-decider
+# The server has no authentication or TLS: bind it to a private address and allow only the application's
+# security group to reach the port.
+[Unit]
+Description=Strands Decider v2 E2B (content filter)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/guardrail-bench
+Environment=HF_HOME=/home/ubuntu/.cache/huggingface
+# Pinned revision: the one this benchmark measured (src/guardbench/registry.py REV).
+ExecStart=/home/ubuntu/guardrail-bench/.venv-v2/bin/strands-decider serve \
+    StrandsAgents/strands-decider-E2B-gemma4-v2-2611 \
+    --revision eca68159a790d1e7ff93559d166dc3fbe24d5975 \
+    --device cuda --host 0.0.0.0 --port 8000
+Restart=on-failure
+RestartSec=5
+# Model download and warm-up happen before the port opens.
+TimeoutStartSec=900
+
+[Install]
+WantedBy=multi-user.target

@@ -44,6 +44,7 @@ Recall = share of harmful inputs blocked, FPR = share of benign inputs blocked.
   over-blocking went from 0% to 12%).
 * **Strands Decider v2 (added 2026-11-26, measured on L40S, METHODOLOGY chapter 9)** was evaluated with the same
   four pre-registered wordings and the same selection procedure as v1.
+  * **v2 is a different model from v1 (Gemma 4 base) and it is better.** Recall rose sharply on all four Korean sets (MultiJail 39% → 78%), and output filtering and denied topics improved too. For self-hosting, use v2 rather than v1. How to serve it on EC2: [serving/README.en.md](serving/README.en.md).
   * E2B raised Korean pooled recall from 42% (v1 2B) to 79%, with FPR going from 2.2% to 11.0%; it still blocks
     only 1 of the 40 business sentences. That is close to Guardrails Standard (76.8% / 12.4%) and below
     Qwen3Guard 4B (88.3% / 10.0%). Recall at 5% calibrated FPR rose from 52% to 64%.
@@ -109,6 +110,7 @@ scripts/
   stats_tests.py           McNemar (Holm) + paired bootstrap
   cascade.py               accuracy, cost and latency of cascades
   make_pii_ko.py / pii_guardrail_setup.py / pii_eval.py  Korean PII detection
+serving/                   serving Strands Decider v2 E2B on EC2 (client, deployment check, systemd unit)
 results/summary/           aggregated tables (CSV/JSON) and RESULTS.md
 ```
 

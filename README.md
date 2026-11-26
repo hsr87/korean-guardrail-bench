@@ -25,6 +25,7 @@
 * **카테고리별 strength 조합**(보정셋에서 선택)은 ‘모두 Medium’과 같은 차단율에서 한국어 과차단을 12.4% → 10.4%로 줄였습니다. Misconduct만 낮추면 오탐은 줄지만 차단율이 크게 떨어집니다.
 * **Prompt Guard 2 86M 한국어 파인튜닝**으로 MultiJail 차단율이 0.3% → 60%로 올랐습니다(업무 문장 과차단은 0% → 12%).
 * **Strands Decider v2 (2026-11-26 추가, L40S 측정, METHODOLOGY 9장)**: v1과 같은 질문 문구 4개와 같은 선택 절차로 평가했습니다.
+  * **v2는 v1과 다른 모델(Gemma 4 기반)이고, v1보다 낫습니다.** 한국어 4개 셋 모두에서 Recall이 크게 올랐고(MultiJail 39% → 78%), 응답 필터와 거부 주제도 개선됐습니다. 셀프호스트로 쓴다면 v1 대신 v2를 권장합니다. EC2 서빙 방법은 [serving/README.md](serving/README.md)에 있습니다.
   * E2B는 한국어 합산 Recall이 v1 2B의 42%에서 79%로 올랐고 FPR은 2.2%에서 11.0%로 올랐습니다. 업무 문장 오차단은 40건 중 1건으로 v1과 같습니다. Guardrails Standard(76.8% / 12.4%)와 비슷하고 Qwen3Guard 4B(88.3% / 10.0%)에는 못 미칩니다. FPR 5% 맞춤 Recall은 52%에서 64%로 올랐습니다.
   * 거부 주제에서 비슷한 허용 질문 오차단이 69%에서 0%로 줄었습니다(금지 주제 Recall 97%). 응답 필터 F1은 0.631에서 0.722로, 거절 답변 오차단은 6.3%에서 0.9%로 개선됐습니다.
   * 자모 분리 입력에서도 Recall은 거의 그대로(77.3% → 76.7%)지만 무해 문장 차단은 11.5%에서 37.7%로 늘었습니다.
@@ -74,6 +75,7 @@ scripts/
   stats_tests.py           McNemar(Holm) + 짝지은 부트스트랩
   cascade.py               계단식 구성의 정확도·비용·지연
   make_pii_ko.py / pii_guardrail_setup.py / pii_eval.py  한국어 PII 탐지
+serving/                   Strands Decider v2 E2B EC2 서빙 (클라이언트, 배포 점검, systemd 유닛)
 results/                   예측 원본, 요약표, 지연시간
 ```
 
